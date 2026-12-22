@@ -17,7 +17,7 @@ const Home = () => {
   const [sortBy, setSortBy] = useState('featured');
 
   useEffect(() => {
-    document.title = 'Kadali Dhaara Naturals | Handcrafted Banana Fibre & Bark Master Catalog (113 Items)';
+    document.title = 'Kadali Dhaara Naturals | Handcrafted Banana Fibre & Bark Master Catalog (47 Items)';
   }, []);
 
   const handleReset = () => {
@@ -119,7 +119,7 @@ const Home = () => {
         <div className="home-strip-content">
           <div className="strip-badge-row">
             <span className="strip-badge">
-              <Sparkles size={13} /> 113 Artisan Handcrafted Creations • Pulivendula, AP
+              <Sparkles size={13} /> 47 Artisan Handcrafted Creations • Pulivendula, AP
             </span>
             <span className="strip-badge-sub">100% Eco-Friendly • Custom B2B & Export Ready</span>
           </div>

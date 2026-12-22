@@ -63,7 +63,7 @@ const CatalogFilters = ({
           <Search size={18} className="search-icon" />
           <input
             type="text"
-            placeholder="Search 113 products (e.g. Planter, Bag, Mat, Fruit Tray, Pooja...)"
+            placeholder="Search 47 products (e.g. Planter, Bag, Mat, Fruit Tray, Pooja...)"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />

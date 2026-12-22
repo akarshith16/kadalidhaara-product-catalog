@@ -58,51 +58,6 @@
     ]
   },
   {
-    "id": 5,
-    "page": 6,
-    "name": "Protective Woven Refrigerator Cover",
-    "price": "1200",
-    "dimensions": "Height 41” /Width 22”",
-    "category": "Mats & Covers",
-    "image": "images/fridgecover_wellness.png",
-    "originalText": "5. Banana Fibre Mat Fridge Cover \nDimension :Height 41” /Width 22” \nPrice : 1200",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 6,
-    "page": 7,
-    "name": "Handcrafted Deep Storage Basket",
-    "price": "700",
-    "dimensions": "Height 7” /Dia 29”",
-    "category": "Baskets & Trays",
-    "image": "images/basket2_hotel.png",
-    "originalText": "6. Banana Fibre Handmade Basket \nDimension : Height 7” /Dia 29” \n \nPrice :700",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
-    ]
-  },
-  {
-    "id": 7,
-    "page": 8,
-    "name": "Natural Woven Sun Cap",
-    "price": "250",
-    "dimensions": "Dia 42 “ / Width 14”",
-    "category": "Decor & Utility",
-    "image": "images/page_8_img_1.jpeg",
-    "originalText": "7. Banana Fiber Handmade Cap \nDimension : Dia 42 “ / Width 14” \nPrice : 250",
-    "industries": [
-      "lifestyle",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
     "id": 8,
     "page": 9,
     "name": "Handcrafted Botanical Wall Hanging",
@@ -115,20 +70,6 @@
       "hotels",
       "lifestyle",
       "interiors"
-    ]
-  },
-  {
-    "id": 9,
-    "page": 10,
-    "name": "Artisan Insulated Lunch Tote",
-    "price": "750rps",
-    "dimensions": "Height 9” / Dia 35 “",
-    "category": "Bags & Handbags",
-    "image": "images/lunchbag_corporate.png",
-    "originalText": "9. Banana Fibre Handmade Lunchbag \nDimension : Height 9” / Dia 35 “ \nPrice : 750rps",
-    "industries": [
-      "corporate",
-      "lifestyle"
     ]
   },
   {
@@ -147,33 +88,6 @@
     ]
   },
   {
-    "id": 11,
-    "page": 12,
-    "name": "Multipurpose Hanging Wall Caddy",
-    "price": "600",
-    "dimensions": "Height 48 “ / Weight",
-    "category": "Decor & Utility",
-    "image": "images/page_12_img_1.jpeg",
-    "originalText": "11. Banana Fibre Handmade Wall Hanger \nDimension : Height 48 “ / Weight \n250Gram \nPrice :600",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 12,
-    "page": 13,
-    "name": "Elegance Woven Shoulder Handbag",
-    "price": "500rps",
-    "dimensions": "Height 10” / Width 5 “",
-    "category": "Bags & Handbags",
-    "image": "images/page_13_img_1.jpeg",
-    "originalText": "12. Banana Fibre Ladies Handbag \nDimension : Height 10” / Width 5 “ \n \nPrice : 500rps",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
     "id": 13,
     "page": 14,
     "name": "Artisanal Oval Silhouette Handbag",
@@ -182,19 +96,6 @@
     "category": "Bags & Handbags",
     "image": "images/page_14_img_1.jpeg",
     "originalText": "13. Banana Fibre Oval type ladies bag \nDimension :Dia Height 9 “ / Width 13 \n“ \nPrice : 750",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
-    "id": 14,
-    "page": 15,
-    "name": "Heritage Weave Day Handbag",
-    "price": "1100",
-    "dimensions": "HT 10” /",
-    "category": "Bags & Handbags",
-    "image": "images/page_15_img_1.jpeg",
-    "originalText": "14. Banana Fibre Handmade Ladies Bag \nDimension : HT 10” / \nWd 4 “ \nPrice :1100",
     "industries": [
       "lifestyle"
     ]
@@ -226,19 +127,6 @@
       "corporate",
       "lifestyle",
       "interiors"
-    ]
-  },
-  {
-    "id": 17,
-    "page": 18,
-    "name": "Structured Square Tote Handbag",
-    "price": "650",
-    "dimensions": "Dia Height 7 “/ Width 5.5 “",
-    "category": "Bags & Handbags",
-    "image": "images/page_18_img_1.jpeg",
-    "originalText": "17. Banana Fibre square type bag(SQ) \nDimension : Dia Height 7 “/ Width 5.5 “ \n \nPrice : 650",
-    "industries": [
-      "lifestyle"
     ]
   },
   {
@@ -283,20 +171,6 @@
     ]
   },
   {
-    "id": 21,
-    "page": 22,
-    "name": "Twisted Edge Serving Tray",
-    "price": "725",
-    "dimensions": "Ht 4”/Dia 29 “",
-    "category": "Baskets & Trays",
-    "image": "images/page_22_img_1.jpeg",
-    "originalText": "21. Banana Fibre twisted Tray \n \n \nDimension : Ht 4”/Dia 29 “ \n \nPrice :725 \nDimension : Height 4”/Width 16.5” \n \n        Price :1200",
-    "industries": [
-      "hotels",
-      "food"
-    ]
-  },
-  {
     "id": 22,
     "page": 23,
     "name": "Breathable Woven Car Seat Cushion Cover",
@@ -320,51 +194,6 @@
     "originalText": "23. Banana Fibre Handmade Tray \nDimension : Dia 29 “ / Width 10” \n \nPrice :310",
     "industries": [
       "hotels",
-      "food"
-    ]
-  },
-  {
-    "id": 24,
-    "page": 25,
-    "name": "V-Tapered Woven Gift Basket",
-    "price": "785",
-    "dimensions": "Height 10”/Width 6”",
-    "category": "Baskets & Trays",
-    "image": "images/page_25_img_1.jpeg",
-    "originalText": "24. Banana Bark V Type Handmade Basket \nDimension : Height 10”/Width 6” \n \nPrice :785",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
-    ]
-  },
-  {
-    "id": 25,
-    "page": 26,
-    "name": "Rustic Weave Utility Basket",
-    "price": "850",
-    "dimensions": "Len 17”Wid 6” HT16”",
-    "category": "Baskets & Trays",
-    "image": "images/page_26_img_1.jpeg",
-    "originalText": "25. Banana Bark Handmade Basket \nDimension : Len 17”Wid 6” HT16” \n \nPrice : 850",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
-    ]
-  },
-  {
-    "id": 26,
-    "page": 27,
-    "name": "Deep Market Basket with Sturdy Handles",
-    "price": "1200",
-    "dimensions": "Len 17” Width 7” Height 12”",
-    "category": "Baskets & Trays",
-    "image": "images/page_27_img_1.jpeg",
-    "originalText": "26. Banana Bark Basket with Handle \nDimension : Len 17” Width 7” Height 12” \n \nPrice : 1200",
-    "industries": [
-      "hotels",
-      "weddings",
       "food"
     ]
   },
@@ -427,36 +256,6 @@
     ]
   },
   {
-    "id": 31,
-    "page": 32,
-    "name": "Dual-Tone Reversible Woven Tote",
-    "price": "500",
-    "dimensions": "Height 10.5” / Width 13 “",
-    "category": "Bags & Handbags",
-    "image": "images/page_32_img_1.jpeg",
-    "originalText": "31. Banana Fibre two side Mat Dote Bag \nDimension : Height 10.5” / Width 13 “ \n \nPrice : 500",
-    "industries": [
-      "hotels",
-      "lifestyle",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 32,
-    "page": 33,
-    "name": "Jute-Accented Eco Lunch Bag",
-    "price": "250",
-    "dimensions": "Height 11 “ /Width 11”",
-    "category": "Jute Products",
-    "image": "images/page_33_img_1.jpeg",
-    "originalText": "32. Banana Fibre Value Added with Jute \nDimension : Height 11 “ /Width 11” \nProduct name : Lunch Bag \nRetail Price : 250 \nDimension : Width 21” / Height 14 “ \nProduct Name : File Folder \nPrice : 275",
-    "industries": [
-      "corporate",
-      "lifestyle"
-    ]
-  },
-  {
     "id": 322,
     "page": 33,
     "name": "Jute-Accented Executive Document Folder",
@@ -485,91 +284,6 @@
     ]
   },
   {
-    "id": 34,
-    "page": 35,
-    "name": "Jute-Blended Utility Tote",
-    "price": "220",
-    "dimensions": "Height 1 Feet / Width 17 “ Product",
-    "category": "Jute Products",
-    "image": "images/page_35_img_1.jpeg",
-    "originalText": "34. Banana Fibre Value Added with Jute \nDimension : Height 1 Feet / Width 17 “ Product \nName : Wall Holder \nPrice : 220",
-    "industries": [
-      "corporate"
-    ]
-  },
-  {
-    "id": 35,
-    "page": 36,
-    "name": "Artisanal Wall Medallion Accents",
-    "price": "550",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_36_img_1.jpeg",
-    "originalText": "35. Banana Fibre Handmade Decors \nProduct Name : \nPooja Basket  \n \nPrice :550",
-    "industries": [
-      "hotels",
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 36,
-    "page": 37,
-    "name": "Slim Woven Pencil & Cosmetic Pouch",
-    "price": "100",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_37_img_1.jpeg",
-    "originalText": "36. Banana Fibre Mat Pencil Pouch \nProduct Name – Pencil Pouch Retail  \n \nPrice :100",
-    "industries": [
-      "hotels",
-      "corporate",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 37,
-    "page": 38,
-    "name": "Festive Wedding Return Gift Basket",
-    "price": "650",
-    "dimensions": "",
-    "category": "Baskets & Trays",
-    "image": "images/basket_wedding.png",
-    "originalText": "37. Banana Bark Wedding Return Gifts Baskets \nProduct Name : \nBanana Bark Handmade \nWedding Return gifts Basket  \nPrice : 1800 Wholesale",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
-    ]
-  },
-  {
-    "id": 38,
-    "page": 39,
-    "name": "Circular Handwoven Vanity Bag",
-    "price": "500",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_39_img_1.jpeg",
-    "originalText": "38. Banana Fiber Ladies Hand bag(RD) \nProduct Name : \nBanana Fiber Ladies Hand bag \n(RD) \nPrice :500",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
-    "id": 39,
-    "page": 40,
-    "name": "Modern Structured Tap Shoulder Bag",
-    "price": "600",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_40_img_1.jpeg",
-    "originalText": "39. Banana Fibre Tap Bag \nProduct Name : \nBanana Fibre Tap bag  \n \nPrice : 600",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
     "id": 40,
     "page": 41,
     "name": "Seashell-Embellished Decorative Mat",
@@ -582,88 +296,6 @@
       "hotels",
       "wellness",
       "interiors"
-    ]
-  },
-  {
-    "id": 41,
-    "page": 42,
-    "name": "Organic Biodegradable Dining Eco Plates",
-    "price": "80 Wholesale",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_42_img_1.jpeg",
-    "originalText": "41. Banana Extraction wastage Plates (organic ) \nProduct Name : \nBanana Extraction wastage \nPlates (organic ) \nPrice : 80 Wholesale",
-    "industries": [
-      "lifestyle",
-      "food",
-      "interiors"
-    ]
-  },
-  {
-    "id": 42,
-    "page": 43,
-    "name": "Handwoven Keepsake Photo Frame Mat",
-    "price": "450",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_43_img_1.jpeg",
-    "originalText": "42. Handmade Banana Fibre Mat with photo frame \nProduct Name : \nHandmade Banana Fibre Mat \nwith photo frame \nPrice : 450",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 43,
-    "page": 44,
-    "name": "Traditional Bridal Return Gift Hamper",
-    "price": "650(1 Set 3 pieces)",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_44_img_1.jpeg",
-    "originalText": "43. Banana Bark Wedding Return Gifts \nProduct Name : \nBanana Bark Handmade \nWedding Return gifts \nPrice : 650(1 Set 3 pieces)",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 44,
-    "page": 45,
-    "name": "Embellished Festive Favor Caddy",
-    "price": "300",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_45_img_1.jpeg",
-    "originalText": "44. Banana Bark Wedding Return Gifts \nProduct Name : \nBanana Bark Handmade \nWedding Return gifts  \nPrice : 300",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 45,
-    "page": 46,
-    "name": "Heritage Wedding Keepsake Box",
-    "price": "300",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_46_img_1.jpeg",
-    "originalText": "45. Banana Bark Wedding Return Gifts \nProduct Name : \nBanana Bark Handmade \nWedding Return gifts  \nPrice : 300",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 46,
-    "page": 47,
-    "name": "Royal Celebration Favor Basket",
-    "price": "150",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_47_img_1.jpeg",
-    "originalText": "46. Banana Bark Wedding Return Gifts \nProduct Name : \nBanana Bark Handmade \nWedding Return gifts  \n \nPrice : 150",
-    "industries": [
-      "weddings"
     ]
   },
   {
@@ -690,77 +322,6 @@
     "originalText": "48. Banana Bark Wedding Return Gifts \nProduct Name : \nBanana Bark Handmade \nWedding Return gifts  \nPrice : 300",
     "industries": [
       "weddings"
-    ]
-  },
-  {
-    "id": 49,
-    "page": 50,
-    "name": "Modern Square Woven Handbag",
-    "price": "600",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_50_img_1.jpeg",
-    "originalText": "49. Banana Fiber Ladies Hand bag(Square) \nProduct Name : \nBanana Fiber Ladies Hand \nbag(Square) \nPrice : 600",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
-    "id": 50,
-    "page": 51,
-    "name": "Festive Celebration Gift Box",
-    "price": "200",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_51_img_1.jpeg",
-    "originalText": "50. Banana Fiber Wedding Return Gifts \nProduct Name : \nBanana Bark Handmade \nWedding Return gifts  \nPrice : 200",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 51,
-    "page": 52,
-    "name": "Biodegradable Eco-Sanitary Natural Pads",
-    "price": "250",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_52_img_1.jpeg",
-    "originalText": "51. Banana Fibre Sanitary Pads \nProduct Name : \nBanana Fibre Sanitary Pads \nPrice : 250",
-    "industries": [
-      "lifestyle",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 52,
-    "page": 53,
-    "name": "Hand-Painted Artisan Floral Mat",
-    "price": "600",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_53_img_1.jpeg",
-    "originalText": "52. Banana Fiber Handmade Mat with Handmade Paint \nProduct Name : \nBanana Fiber Handmade Mat \nwith Handmade Paint \nPrice : 600",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 53,
-    "page": 54,
-    "name": "Hand-Painted Folk Art Display Mat",
-    "price": "600",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_54_img_1.jpeg",
-    "originalText": "53. Banana Fiber Handmade Mat with Handmade Paint \nProduct Name : \nBanana Fiber Handmade Mat \nwith Handmade Paint \nPrice : 600",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
     ]
   },
   {
@@ -817,128 +378,6 @@
     ]
   },
   {
-    "id": 58,
-    "page": 59,
-    "name": "Festive Return Gift Wall Medallion",
-    "price": "250",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_59_img_1.jpeg",
-    "originalText": "58. Banana Fibre Handmade Gift Decor \nProduct Name : \nBanana Fibre Handmade Decor \nPrice : 250",
-    "industries": [
-      "hotels",
-      "weddings"
-    ]
-  },
-  {
-    "id": 59,
-    "page": 60,
-    "name": "Grand Wedding Return Gift Hamper",
-    "price": "350",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_60_img_1.jpeg",
-    "originalText": "59. Banana Fiber Wedding Return Gifts \nProduct Name : \nBanana Fiber Wedding Return \nGifts \nPrice : 350",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 60,
-    "page": 61,
-    "name": "Artisanal Showcase Decorative Figurine",
-    "price": "250",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_61_img_1.jpeg",
-    "originalText": "60. Banana Fibre Showcase Gifting Item \nProduct Name : Banana \nFibre Showcase Gifting \nItem \n \nPrice : 250",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 61,
-    "page": 62,
-    "name": "Celebration Return Gift Keepsake",
-    "price": "350",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_62_img_1.jpeg",
-    "originalText": "61. Banana Fiber Handmade Wedding Return Gifts \nProduct Name : \nBanana Fiber Handmade \nWedding Return Gifts \nPrice : 350",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 62,
-    "page": 63,
-    "name": "Handcrafted Heritage Showcase Figurine",
-    "price": "350",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_63_img_1.jpeg",
-    "originalText": "62. Banana Fibre Handmade Showcase Gifts \nProduct Name : \nBanana Fibre Handmade \nShowcase Gifts \nPrice : 350",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 63,
-    "page": 64,
-    "name": "Sculptural Folk Art Showcase Decor",
-    "price": "325",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_64_img_1.jpeg",
-    "originalText": "63. Banana Fibre Handmade Showcase Gifts \nProduct Name : \nBanana Fibre Handmade \nShowcase Gifts \nPrice :325",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 64,
-    "page": 65,
-    "name": "Artisanal Peacock Showcase Figurine",
-    "price": "250",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_65_img_1.jpeg",
-    "originalText": "64. Banana Fibre Handmade Showcase Gifts \nProduct Name : \nBanana Fibre Handmade \nShowcase Gifts \nPrice :250",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
-    "id": 65,
-    "page": 66,
-    "name": "Handcrafted Natural Woven Sun Hat",
-    "price": "300",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_66_img_1.jpeg",
-    "originalText": "65. Banana Fibre Handmade Head cap \nProduct Name : \nBanana Fiber Handmade Head Cap \nPrice : 300",
-    "industries": [
-      "lifestyle",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 66,
-    "page": 67,
-    "name": "Resort Luxury Handwoven Floor Rug",
-    "price": "400",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_67_img_1.jpeg",
-    "originalText": "66. Banana Fibre Handmade Floor Mat \nProduct Name : \nBanana Fiber Handmade Floor Mat \n \nPrice : 400",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
     "id": 67,
     "page": 68,
     "name": "Eco-Living Woven Area Mat",
@@ -951,20 +390,6 @@
       "hotels",
       "wellness",
       "interiors"
-    ]
-  },
-  {
-    "id": 68,
-    "page": 69,
-    "name": "Everyday Sustainable Lunch Bag",
-    "price": "800",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_69_img_1.jpeg",
-    "originalText": "68. Banana Fibre Handmade Lunch Bag \nProduct Name : \nBanana Fiber Handmade Lunch \nBag \nPrice : 800",
-    "industries": [
-      "corporate",
-      "lifestyle"
     ]
   },
   {
@@ -1037,21 +462,6 @@
     ]
   },
   {
-    "id": 74,
-    "page": 75,
-    "name": "Natural Textured Floor & Bench Mat",
-    "price": "300",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_75_img_1.jpeg",
-    "originalText": "74. Banana Fiber Handmade Mat \nProduct Name : \nBanana Fibre Handmade Mat  \n \nPrice :300",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
     "id": 75,
     "page": 76,
     "name": "Geometric Pattern Woven Floor Mat",
@@ -1067,19 +477,6 @@
     ]
   },
   {
-    "id": 76,
-    "page": 77,
-    "name": "Printed Jute Market Shopping Bag",
-    "price": "350",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_77_img_1.jpeg",
-    "originalText": "19.Shopping Bag (JUTE with Printed) \nProduct Name : \nShopping Bag (Jute With Printed)  \n \nPrice : 350",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
     "id": 77,
     "page": 78,
     "name": "Traditional Temple Ritual Pooja Broom",
@@ -1091,47 +488,6 @@
     "industries": [
       "lifestyle",
       "interiors"
-    ]
-  },
-  {
-    "id": 78,
-    "page": 79,
-    "name": "Royal Temple Floral Pooja Basket",
-    "price": "250",
-    "dimensions": "",
-    "category": "Baskets & Trays",
-    "image": "images/page_79_img_1.jpeg",
-    "originalText": "79. Banana Fibre Pooja Basket \nProduct Name : \nBanana Fibre Pooja Basket  \n \nPrice :250",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
-    ]
-  },
-  {
-    "id": 79,
-    "page": 80,
-    "name": "Boutique Stylish Handbag with Braided Handles",
-    "price": "450",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_80_img_1.jpeg",
-    "originalText": "80. Banana Fiber Handmade Stylish Handbag \nProduct Name : \nBanana Fibre Handmade Stylish Handbag  \n \nPrice :450",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
-    "id": 80,
-    "page": 81,
-    "name": "Designer Woven Evening Handbag",
-    "price": "500",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_81_img_1.jpeg",
-    "originalText": "81. Banana Fiber Handmade Stylish Handbag \nProduct Name : \nBanana Fibre Handmade Stylish Handbag  \n \nPrice : 500",
-    "industries": [
-      "lifestyle"
     ]
   },
   {
@@ -1161,35 +517,6 @@
       "hotels",
       "wellness",
       "interiors"
-    ]
-  },
-  {
-    "id": 83,
-    "page": 84,
-    "name": "Comfort-Fit Natural Fiber Slippers",
-    "price": "200",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_84_img_1.jpeg",
-    "originalText": "84. Banana Fiber \nSandals \nProduct Name : \nBanana Fibre sandals \nRetail Price :200  \nSize : VKC Brand 6,7,8,9,10",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 84,
-    "page": 85,
-    "name": "Rustic Weave Storage & Gift Basket",
-    "price": "1100",
-    "dimensions": "",
-    "category": "Baskets & Trays",
-    "image": "images/page_85_img_1.jpeg",
-    "originalText": "85. Banana Bark Handmade Basket \nProduct Name : Banana Bark Handmade \nBasket \n \nPrice : 1100",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
     ]
   },
   {
@@ -1238,34 +565,6 @@
     ]
   },
   {
-    "id": 88,
-    "page": 89,
-    "name": "Heavy-Duty Hand-Twisted Fibre Rope",
-    "price": "Per Meter 5",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_89_img_1.jpeg",
-    "originalText": "89. Banana Fiber Single Twisted Rope \nProduct Name : \nBanana Fibre Single Twisted Rope \n \nPrice : Per Meter 5",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 89,
-    "page": 90,
-    "name": "Insulated Water Dispenser Can Sleeve",
-    "price": "250",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_90_img_1.jpeg",
-    "originalText": "90. Banana Fiber Handmade Water Can Holder \nProduct Name : \nBanana Fibre Handmade Water Can Holder  \n \nPrice : 250",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
     "id": 90,
     "page": 91,
     "name": "Eco Water Bottle Carrier Bag",
@@ -1276,52 +575,6 @@
     "originalText": "91. Water Can Bag \nProduct Name : \nBanana Fibre Mat Water \nCan Bottle Bag  \n \nPrice :220",
     "industries": [
       "lifestyle"
-    ]
-  },
-  {
-    "id": 91,
-    "page": 92,
-    "name": "Luxury Resort Poolside Shopping Tote",
-    "price": "550",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_92_img_1.jpeg",
-    "originalText": "92. Banana Fiber Mat Shopping Bag \nPrice :550",
-    "industries": [
-      "hotels",
-      "lifestyle",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 92,
-    "page": 93,
-    "name": "Single-Use Eco Guest Spa Sandals",
-    "price": "250",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_93_img_1.jpeg",
-    "originalText": "93. Banana Fiber Mat Sandals \nProduct Name : \nBanana Fibre Mat Sandals (onetime \nuse) \n \nPrice :250",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 93,
-    "page": 94,
-    "name": "Woven Handbag with Genuine Leather Straps",
-    "price": "550",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_94_img_1.jpeg",
-    "originalText": "94. Banana Fiber Mat \nBag(Leather) \nProduct Name : \nBanana Fibre Mat Ladies Bag With Leather \nHandle \nPrice :550",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
     ]
   },
   {
@@ -1353,60 +606,6 @@
     ]
   },
   {
-    "id": 96,
-    "page": 97,
-    "name": "Golden Wedding Jute Gift Bag",
-    "price": "220",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_97_img_1.jpeg",
-    "originalText": "97. Wedding Bag (JUTE) \nProduct Name : Wedding Bag (Jute) \n \nPrice :220",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
-    "id": 97,
-    "page": 98,
-    "name": "Classic Wedding Favor Jute Bag",
-    "price": "220(UPTO 500 Pieces)",
-    "dimensions": "",
-    "category": "Bags & Handbags",
-    "image": "images/page_98_img_1.jpeg",
-    "originalText": "98. Wedding Bag (JUTE) \nProduct Name : \nWedding Bag (JUTE) \nPrice :220(UPTO 500 Pieces) \nSize : 10” Height /10”Width",
-    "industries": [
-      "lifestyle"
-    ]
-  },
-  {
-    "id": 98,
-    "page": 99,
-    "name": "Handcrafted Basket with Natural Bamboo Handle",
-    "price": "1500",
-    "dimensions": "",
-    "category": "Baskets & Trays",
-    "image": "images/page_99_img_1.jpeg",
-    "originalText": "99. Banana Bark Handmade Basket with Bamboo \nHandle \nProduct Name : \nBanana Bark Handmade Basket \n(Bamboo Handle )  \n \nPrice :1500",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
-    ]
-  },
-  {
-    "id": 99,
-    "page": 100,
-    "name": "Non-Woven Festive Celebration Favor Bag",
-    "price": "110",
-    "dimensions": "",
-    "category": "Wedding Return Gifts",
-    "image": "images/page_100_img_1.jpeg",
-    "originalText": "100. Wedding \nBag (NON-\nWoven ) \nProduct Name : \nWedding Bag (NON –Woven Cloth ) \n \nPrice :110",
-    "industries": [
-      "weddings"
-    ]
-  },
-  {
     "id": 100,
     "page": 101,
     "name": "Indoor Botanical Planter Pot",
@@ -1420,20 +619,6 @@
     ]
   },
   {
-    "id": 101,
-    "page": 102,
-    "name": "Planter Basket with Integrated Growbag",
-    "price": "750",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_102_img_1.jpeg",
-    "originalText": "102. Banana Bark \nBasket with Growbag \nProduct Name : \nBanana Bark Basket With Growbag  \n \nPrice :750",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
     "id": 102,
     "page": 103,
     "name": "Handwoven Jewellery & Trinket Box",
@@ -1442,20 +627,6 @@
     "category": "Decor & Utility",
     "image": "images/page_103_img_1.jpeg",
     "originalText": "103. Banana Fiber \nMat Storage/Jewel \nBox \nProduct Name : \nBanana Fibre Mat Storage/Jewel Box  \n \nPrice : 320",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 103,
-    "page": 104,
-    "name": "Handcrafted Natural Fibre Sun Visor Cap",
-    "price": "300",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_104_img_1.jpeg",
-    "originalText": "104. Banana Fiber \nHandmade Cap \nProduct Name : \nBanana Fibre Handmade Cap  \n \nPrice :300",
     "industries": [
       "lifestyle",
       "interiors"
@@ -1477,35 +648,6 @@
     ]
   },
   {
-    "id": 105,
-    "page": 106,
-    "name": "Artisan Bread Basket with Teak Base",
-    "price": "550",
-    "dimensions": "",
-    "category": "Baskets & Trays",
-    "image": "images/page_106_img_1.jpeg",
-    "originalText": "106. Banana Fibre Handmade Bread Basket with wooden Plate (Inside Image similar Change ) \nPrice : 550  \nSize : 16 cms Top Height /Dia 38 cms / 36 cms Bottom/4cms Bottom Raise",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
-    ]
-  },
-  {
-    "id": 106,
-    "page": 107,
-    "name": "Foldable Contemporary Shopping Bag",
-    "price": "485",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_107_img_1.jpeg",
-    "originalText": "107. Banana Fiber Stylish \nBag \nProduct Name : \nBanana Fibre Stylish Bag \n(Folding) \nPrice :485",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
     "id": 107,
     "page": 108,
     "name": "Countertop Cutlery & Spoon Holder",
@@ -1517,79 +659,6 @@
     "industries": [
       "lifestyle",
       "interiors"
-    ]
-  },
-  {
-    "id": 108,
-    "page": 109,
-    "name": "Artisanal Tourist Travel Wallet Clutch",
-    "price": "450",
-    "dimensions": "",
-    "category": "Mats & Covers",
-    "image": "images/page_109_img_1.jpeg",
-    "originalText": "109. Banana Fiber Mat Tourist \nPurse \nProduct Name : \nBanana Fibre Mat Tourist Purse  \n \nPrice :450",
-    "industries": [
-      "hotels",
-      "wellness",
-      "interiors"
-    ]
-  },
-  {
-    "id": 109,
-    "page": 110,
-    "name": "Urban Chic Everyday Handbag",
-    "price": "550",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_110_img_1.jpeg",
-    "originalText": "110. Banana Fiber \nStylish Handbag \nProduct Name : \nBanana Fibre Stylish Hand Bag  \n \nPrice :550",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 110,
-    "page": 111,
-    "name": "Accordion Expandable Woven Wall Hanger",
-    "price": "600",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_111_img_1.jpeg",
-    "originalText": "111. Wall Hanger \nProduct Name : \nBanana Fibre Handmade Wall Hanger   \n \nPrice :600",
-    "industries": [
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 111,
-    "page": 112,
-    "name": "Handcrafted Mandala Wall Art Decor",
-    "price": "500",
-    "dimensions": "",
-    "category": "Decor & Utility",
-    "image": "images/page_112_img_1.jpeg",
-    "originalText": "112. Banana Fiber \nHandmade Wall Decor \nProduct Name : \nBanana Fibre Handmade Wall Decor \n \nPrice :500",
-    "industries": [
-      "hotels",
-      "lifestyle",
-      "interiors"
-    ]
-  },
-  {
-    "id": 112,
-    "page": 113,
-    "name": "Classic Round Multipurpose Woven Basket",
-    "price": "550",
-    "dimensions": "",
-    "category": "Baskets & Trays",
-    "image": "images/page_113_img_1.jpeg",
-    "originalText": "113. Banana Fiber Handmade Basket 24 \n \n \nProduct Name : \nBanana Fibre Handmade Basket 24   \n \nPrice :550",
-    "industries": [
-      "hotels",
-      "weddings",
-      "food"
     ]
   }
 ]

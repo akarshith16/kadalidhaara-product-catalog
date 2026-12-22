@@ -56,7 +56,7 @@ const Navbar = () => {
           </Link>
 
           <Link to="/catalog" onClick={closeMenu} className={`catalog-link-highlight ${location.pathname === '/catalog' ? 'active' : ''}`}>
-            <Grid size={15} /> All Products (113)
+            <Grid size={15} /> All Products (47)
           </Link>
 
           <div className="dropdown">

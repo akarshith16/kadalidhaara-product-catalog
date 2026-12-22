@@ -16,7 +16,7 @@ const Catalog = () => {
   const [sortBy, setSortBy] = useState('featured');
 
   useEffect(() => {
-    document.title = 'Full Product Catalog (113 Items) | Kadali Dhaara Naturals';
+    document.title = 'Full Product Catalog (47 Items) | Kadali Dhaara Naturals';
   }, []);
 
   const handleReset = () => {
@@ -105,7 +105,7 @@ const Catalog = () => {
     <div className="catalog-master-page">
       <HeroSection
         title="Complete Artisan Product Collection"
-        subtitle="113 Sustainable, Export-Ready Handcrafted Banana Fiber & Bark Creations"
+        subtitle="47 Sustainable, Export-Ready Handcrafted Banana Fiber & Bark Creations"
         imageClass="hero-home"
       />
 
