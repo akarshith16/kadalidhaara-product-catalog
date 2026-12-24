@@ -16,7 +16,6 @@ const InquiryDrawer = () => {
   const [buyerInfo, setBuyerInfo] = useState({
     name: '',
     phone: '',
-    email: '',
     location: '',
     generalNotes: '',
   });
@@ -52,9 +51,7 @@ const InquiryDrawer = () => {
     return encodeURIComponent(msg);
   };
 
-  const handleWhatsAppSend = () => {
-    window.open(`https://wa.me/919110251901?text=${generateWhatsAppMessage()}`, '_blank');
-  };
+  const whatsappUrl = `https://wa.me/919110251901?text=${generateWhatsAppMessage()}`;
 
   const handleEmailSend = () => {
     const subject = encodeURIComponent(`New Order: ${buyerInfo.name || 'Customer'} (${totalUnits} items)`);
@@ -73,18 +70,18 @@ const InquiryDrawer = () => {
 
   return (
     <>
-      <div className="drawer-backdrop" onClick={() => setIsDrawerOpen(false)} />
+      <div className="drawer-overlay" onClick={() => setIsDrawerOpen(false)} />
 
-      <div className="inquiry-drawer">
+      <div className="rfq-drawer open" role="dialog" aria-label="Shopping Cart">
         <div className="drawer-header">
-          <div className="drawer-title-row">
+          <div className="drawer-title">
             <ShoppingBag size={22} className="drawer-icon" />
             <div>
               <h3>Your Cart</h3>
-              <p className="drawer-subtitle">{totalUnits} items selected</p>
+              <p>{totalUnits} {totalUnits === 1 ? 'item' : 'items'} selected</p>
             </div>
           </div>
-          <button className="btn-close-drawer" onClick={() => setIsDrawerOpen(false)}>
+          <button className="btn-close-drawer" onClick={() => setIsDrawerOpen(false)} aria-label="Close Cart">
             <X size={24} />
           </button>
         </div>
@@ -183,10 +180,16 @@ const InquiryDrawer = () => {
               <span>₹{orderTotal.toLocaleString('en-IN')}</span>
             </div>
             <div className="footer-actions">
-              <button className="btn-whatsapp-rfq" onClick={handleWhatsAppSend}>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-whatsapp-rfq"
+                style={{ textDecoration: 'none' }}
+              >
                 <MessageCircle size={18} />
                 <span>Order via WhatsApp</span>
-              </button>
+              </a>
               <button className="btn-email-rfq" onClick={handleEmailSend}>
                 <Mail size={18} />
                 <span>Order via Email</span>
