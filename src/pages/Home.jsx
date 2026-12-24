@@ -1,11 +1,62 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import HeroSection from '../components/HeroSection';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Sparkles, ShieldCheck, Globe, Leaf, FileText, PhoneCall } from 'lucide-react';
+import allProductsData from '../products_mapped.json';
 import ProductCard from '../components/ProductCard';
 import CatalogFilters from '../components/CatalogFilters';
 import { useInquiry } from '../context/InquiryContext';
-import allProductsData from '../products_mapped.json';
-import { Link } from 'react-router-dom';
-import { FileText, Sparkles, ShieldCheck, Truck, RefreshCw, Grid } from 'lucide-react';
+import { filterAndSortProducts } from '../utils/filterProducts';
+
+const verticals = [
+  {
+    title: 'Handcrafted Banana Fibre & Bark',
+    count: '47 SKUs',
+    desc: 'Artisan-woven baskets, fruit trays, planters, handbags, pooja mats, and wedding hampers.',
+    image: '/images/hotels_1_enhanced.png',
+    category: 'Baskets & Trays',
+    tag: 'Craft Heritage',
+  },
+  {
+    title: 'Biodegradable Tableware & Packaging',
+    count: '13 SKUs',
+    desc: 'Rice-husk & natural-fiber parcel boxes, biriyani boxes, meal trays, plates, bowls, cups & spoons.',
+    image: '/images/verticals/biodegradable-packaging.jpg',
+    category: 'Biodegradable Tableware',
+    tag: 'Zero Plastic',
+  },
+  {
+    title: 'Banana Fibre & Cotton Yarns',
+    count: '6 Grades',
+    desc: 'High-tensile raw banana fibre, natural cotton blends, dyed skeins, cones, and fine-count yarns.',
+    image: '/images/verticals/banana-fibre-yarn.jpg',
+    category: 'Banana Fibre & Yarn',
+    tag: 'Textile Raw Material',
+  },
+  {
+    title: 'Dehydrated Veg, Fruit & Powders',
+    count: '6 Bulk Lines',
+    desc: 'Export-grade onion & garlic flakes/powder, ginger, moringa, fruit powders, and leafy greens.',
+    image: '/images/verticals/dehydrated-veg-fruit.jpg',
+    category: 'Dehydrated Veg & Fruit',
+    tag: '100% Chemical-Free',
+  },
+  {
+    title: 'Premium Indian Spice Powders',
+    count: '8 Varieties',
+    desc: 'Turmeric (3% curcumin), chilli, sambar masala, curry leaves, Tellicherry pepper, cumin & moringa.',
+    image: '/images/verticals/spice-powders.jpg',
+    category: 'Spice Powders',
+    tag: 'Export Quality',
+  },
+  {
+    title: 'Premium Dry Fruits & Nuts',
+    count: '8 Varieties',
+    desc: 'Handpicked almonds, cashews, pistachios, golden raisins, walnuts, dates, figs & apricots.',
+    image: '/images/verticals/dry-fruits-nuts.jpg',
+    category: 'Dry Fruits & Nuts',
+    tag: 'Bulk & Gifting',
+  },
+];
 
 const Home = () => {
   const { setLineSheetData } = useInquiry();
@@ -17,7 +68,7 @@ const Home = () => {
   const [sortBy, setSortBy] = useState('featured');
 
   useEffect(() => {
-    document.title = 'Kadali Dhaara Naturals | Handcrafted Banana Fibre & Bark Master Catalog (47 Items)';
+    document.title = 'Kadali Dhaara Naturals | Sustainable Crafts, Packaging, Yarns & Natural Foods';
   }, []);
 
   const handleReset = () => {
@@ -28,122 +79,131 @@ const Home = () => {
     setSortBy('featured');
   };
 
-  const filteredProducts = useMemo(() => {
-    let result = [...allProductsData];
-
-    // Search query
-    if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase();
-      result = result.filter(p =>
-        p.name.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
-        (p.dimensions && p.dimensions.toLowerCase().includes(q)) ||
-        (p.originalText && p.originalText.toLowerCase().includes(q))
-      );
+  const handleSelectVertical = (category) => {
+    setSelectedCategory(category);
+    const el = document.getElementById('products-catalog');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
     }
+  };
 
-    // Category filter
-    if (selectedCategory !== 'All Categories') {
-      result = result.filter(p => p.category === selectedCategory);
-    }
-
-    // Material filter
-    if (selectedMaterial !== 'All Materials') {
-      if (selectedMaterial === 'Banana Bark') {
-        result = result.filter(p =>
-          p.name.toLowerCase().includes('bark') ||
-          (p.originalText && p.originalText.toLowerCase().includes('bark'))
-        );
-      } else if (selectedMaterial === 'Jute Blends') {
-        result = result.filter(p =>
-          p.name.toLowerCase().includes('jute') ||
-          p.category === 'Jute Products' ||
-          (p.originalText && p.originalText.toLowerCase().includes('jute'))
-        );
-      } else if (selectedMaterial === 'Banana Fiber') {
-        result = result.filter(p =>
-          !p.name.toLowerCase().includes('bark') &&
-          !p.name.toLowerCase().includes('jute')
-        );
-      }
-    }
-
-    // Price range
-    result = result.filter(p => {
-      const priceNum = parseInt(String(p.price).replace(/[^0-9]/g, '')) || 0;
-      return priceNum >= selectedPriceRange.min && priceNum <= selectedPriceRange.max;
-    });
-
-    // Sort
-    if (sortBy === 'price_asc') {
-      result.sort((a, b) => {
-        const pa = parseInt(String(a.price).replace(/[^0-9]/g, '')) || 0;
-        const pb = parseInt(String(b.price).replace(/[^0-9]/g, '')) || 0;
-        return pa - pb;
-      });
-    } else if (sortBy === 'price_desc') {
-      result.sort((a, b) => {
-        const pa = parseInt(String(a.price).replace(/[^0-9]/g, '')) || 0;
-        const pb = parseInt(String(b.price).replace(/[^0-9]/g, '')) || 0;
-        return pb - pa;
-      });
-    } else if (sortBy === 'name_asc') {
-      result.sort((a, b) => a.name.localeCompare(b.name));
-    }
-
-    return result;
-  }, [searchQuery, selectedCategory, selectedMaterial, selectedPriceRange, sortBy]);
+  const filteredProducts = useMemo(
+    () =>
+      filterAndSortProducts(allProductsData, {
+        searchQuery,
+        selectedCategory,
+        selectedMaterial,
+        selectedPriceRange,
+        sortBy,
+      }),
+    [searchQuery, selectedCategory, selectedMaterial, selectedPriceRange, sortBy]
+  );
 
   const openLineSheet = () => {
     setLineSheetData({
-      title: selectedCategory !== 'All Categories' ? selectedCategory : 'Full Wholesale Collection',
-      subtitle: `Curated assortment of ${filteredProducts.length} handcrafted products`,
-      products: filteredProducts
+      title: selectedCategory !== 'All Categories' ? selectedCategory : 'Kadali Dhaara Master Collection',
+      subtitle: `Curated assortment of ${filteredProducts.length} natural & sustainable products`,
+      products: filteredProducts,
     });
   };
 
   const industries = [
-    { title: "Hotels, Resorts & Homestays", path: "/industry/hotels", image: "/images/hotels_1_enhanced.png" },
-    { title: "Corporate Gifting", path: "/industry/corporate", image: "/images/lunchbag_corporate.png" },
-    { title: "Weddings & Events", path: "/industry/weddings", image: "/images/weddings_99_enhanced.png" },
-    { title: "Lifestyle & Home Decor", path: "/industry/lifestyle", image: "/images/lifestyle_101_enhanced.png" },
-    { title: "Organic & Premium Food Brands", path: "/industry/food", image: "/images/hotels_105_enhanced.png" },
-    { title: "Ayurveda / Wellness / Yoga", path: "/industry/wellness", image: "/images/yogamat_wellness.png" },
-    { title: "Interior Designers & Studios", path: "/industry/interiors", image: "/images/lifestyle_110_enhanced.png" }
+    { title: 'Hotels, Resorts & Homestays', path: '/industry/hotels', image: '/images/hotels_1_enhanced.png' },
+    { title: 'Food Brands & Cloud Kitchens', path: '/industry/food', image: '/images/verticals/biodegradable-packaging.jpg' },
+    { title: 'Corporate Gifting', path: '/industry/corporate', image: '/images/verticals/dry-fruits-nuts.jpg' },
+    { title: 'Weddings & Events', path: '/industry/weddings', image: '/images/weddings_99_enhanced.png' },
+    { title: 'Lifestyle & Home Decor', path: '/industry/lifestyle', image: '/images/lifestyle_101_enhanced.png' },
+    { title: 'Ayurveda / Wellness / Yoga', path: '/industry/wellness', image: '/images/yogamat_wellness.png' },
+    { title: 'Interior Designers & Studios', path: '/industry/interiors', image: '/images/lifestyle_110_enhanced.png' },
   ];
 
   return (
     <div className="home-page">
-      {/* Sleek Compact Header Strip: Immediate Context & Direct Product Access */}
+      {/* Brand Persona Hero Strip */}
       <section className="home-header-strip">
-        <div className="home-strip-content">
-          <div className="strip-badge-row">
-            <span className="strip-badge">
-              <Sparkles size={13} /> 47 Artisan Handcrafted Creations • Pulivendula, AP
-            </span>
-            <span className="strip-badge-sub">100% Eco-Friendly • Custom B2B & Export Ready</span>
+        <div className="home-strip-grid">
+          <div className="home-strip-content">
+            <div className="strip-badge-row">
+              <span className="strip-badge">
+                <Sparkles size={13} /> 88 Natural & Sustainable Products • Pulivendula, AP
+              </span>
+              <span className="strip-badge-sub">100% Natural • Biodegradable • B2B & Export Ready</span>
+            </div>
+            <h1>From Farm, Fibre &amp; Artisan Hands to Global Business</h1>
+            <p className="strip-desc">
+              <strong>Kadali Dhaara Naturals</strong> is your unified B2B sourcing partner for handcrafted banana-fibre decor, biodegradable rice-husk tableware, natural yarns, dehydrated produce, authentic Indian spices, and premium dry fruits.
+            </p>
+            <div className="hero-cta-row">
+              <a href="#products-catalog" className="btn-hero-primary">
+                Browse All 88 Products <ArrowRight size={16} />
+              </a>
+              <a
+                href="https://wa.me/919110251901?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20would%20like%20to%20request%20a%20bulk%20wholesale%20quote."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-hero-wa"
+              >
+                <PhoneCall size={15} /> WhatsApp B2B Desk (+91 91102 51901)
+              </a>
+            </div>
           </div>
-          <h1>Handcrafted Banana Fibre & Bark Master Catalog</h1>
-          <p className="strip-desc">
-            Explore our complete handcrafted collection across Baskets, Mats, Planters, Bags, and Room Utilities with live B2B wholesale quoting.
-          </p>
 
-          {/* Quick Sector Shortcut Jump Links */}
-          <div className="sector-jump-pills">
-            <span className="jump-label">Explore by Sector:</span>
-            {industries.map((ind, idx) => (
-              <Link to={ind.path} key={idx} className="jump-pill">
-                {ind.title} &rarr;
-              </Link>
-            ))}
+          <div className="home-strip-logo-card">
+            <img src="/images/logo.jpg" alt="Kadali Dhaara Naturals Logo" className="hero-brand-logo" />
           </div>
         </div>
       </section>
 
-      {/* Main Artisan Product Catalog Section (Direct on First Page) */}
+      {/* 6 Unified Product Verticals Showcase */}
+      <section className="verticals-showcase-section">
+        <div className="verticals-header">
+          <div>
+            <span className="section-eyebrow">Six Unified Product Verticals</span>
+            <h2>Everything We Craft, Pack &amp; Supply</h2>
+          </div>
+          <p className="verticals-sub">Click any vertical to filter the live catalog below and add items directly to your RFQ Quote Basket.</p>
+        </div>
+
+        <div className="verticals-grid">
+          {verticals.map((v) => (
+            <button
+              key={v.title}
+              type="button"
+              className={`vertical-card ${selectedCategory === v.category ? 'active-vertical' : ''}`}
+              onClick={() => handleSelectVertical(v.category)}
+            >
+              <div className="vertical-img-wrap">
+                <img src={v.image} alt={v.title} loading="lazy" />
+                <span className="vertical-tag">{v.tag}</span>
+              </div>
+              <div className="vertical-body">
+                <div className="vertical-top-row">
+                  <h3>{v.title}</h3>
+                  <span className="vertical-count">{v.count}</span>
+                </div>
+                <p>{v.desc}</p>
+                <span className="vertical-link-cta">
+                  Explore Line <ArrowRight size={14} />
+                </span>
+              </div>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      {/* Main Interactive Product Catalog */}
       <section className="home-catalog-section" id="products-catalog">
         <div className="catalog-content-container">
-          {/* Search, Filter Pills, Sort & Line Sheet Toolbar */}
+          <div className="home-catalog-bar">
+            <div className="home-catalog-heading">
+              <h2>Unified Master Catalog ({filteredProducts.length} Items)</h2>
+              <p>Click any product for bulk tiers, specifications, or instant RFQ addition.</p>
+            </div>
+            <button className="btn-download-linesheet" onClick={openLineSheet}>
+              <FileText size={16} /> View &amp; Print Line Sheet ({filteredProducts.length} items)
+            </button>
+          </div>
+
           <CatalogFilters
             searchQuery={searchQuery}
             setSearchQuery={setSearchQuery}
@@ -160,19 +220,18 @@ const Home = () => {
             openLineSheet={openLineSheet}
           />
 
-          {/* Product Grid - Immediate Visibility */}
-          <div className="catalog-grid-section">
+          <div className="catalog-grid-wrapper">
             {filteredProducts.length === 0 ? (
               <div className="no-results-box">
                 <h3>No products match your active filters</h3>
-                <p>Try resetting the search terms or selecting a different material/category.</p>
+                <p>Try clearing your search query or adjusting the category and material filters.</p>
                 <button className="btn-reset-large" onClick={handleReset}>
                   Reset All Filters
                 </button>
               </div>
             ) : (
-              <div className="product-grid">
-                {filteredProducts.map(product => (
+              <div className="products-grid">
+                {filteredProducts.map((product) => (
                   <ProductCard key={product.id} product={product} />
                 ))}
               </div>
@@ -181,50 +240,64 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Curated Sector / Industry Collections */}
-      <section className="explore-industries">
-        <div className="section-header-center">
-          <div className="catalog-section-badge">
-            <Grid size={14} /> Tailored Sector Solutions
+      {/* Value Props / Trust Banner */}
+      <section className="value-props-strip">
+        <div className="prop-item">
+          <Leaf size={20} className="prop-icon" />
+          <div>
+            <strong>100% Natural &amp; Biodegradable</strong>
+            <span>Zero plastics, zero chemical additives</span>
           </div>
-          <h2>Curated Industry Collections</h2>
-          <p>Hand-selected product lines engineered for specific hospitality, corporate, and retail needs.</p>
         </div>
-        <div className="industry-grid">
-          {industries.map((ind, idx) => (
-            <Link to={ind.path} key={idx} className="industry-card" style={{ backgroundImage: `url(${ind.image})`, backgroundSize: 'cover', backgroundPosition: 'center', position: 'relative', overflow: 'hidden', color: 'white' }}>
-              <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%)', zIndex: 1 }}></div>
-              <div style={{ position: 'relative', zIndex: 2 }}>
-                <h3 style={{ color: 'white' }}>{ind.title}</h3>
-                <p style={{ color: '#f1cf8c' }}>View Collection &rarr;</p>
+        <div className="prop-item">
+          <ShieldCheck size={20} className="prop-icon" />
+          <div>
+            <strong>Direct Source &amp; Artisan Pricing</strong>
+            <span>Pulivendula craft clusters &amp; farm sourcing</span>
+          </div>
+        </div>
+        <div className="prop-item">
+          <Globe size={20} className="prop-icon" />
+          <div>
+            <strong>Custom Branding &amp; Bulk Export</strong>
+            <span>Private labels, moisture-sealed freight</span>
+          </div>
+        </div>
+      </section>
+
+      {/* Curated Collections by Industry */}
+      <section className="industries-section">
+        <div className="section-header">
+          <h2>Curated Solutions by Industry</h2>
+          <p>Explore tailored assortments across hospitality, foodservice, textiles, gifting, and retail.</p>
+        </div>
+
+        <div className="industries-grid">
+          {industries.map((ind) => (
+            <Link to={ind.path} key={ind.path} className="industry-card">
+              <div className="industry-card-img-wrapper">
+                <img src={ind.image} alt={ind.title} loading="lazy" />
+                <div className="industry-card-overlay" />
+              </div>
+              <div className="industry-card-content">
+                <h3>{ind.title}</h3>
+                <span className="explore-link">
+                  View Collection <ArrowRight size={14} />
+                </span>
               </div>
             </Link>
           ))}
         </div>
       </section>
-      
-      {/* Brand & B2B Values */}
-      <section className="why-choose-us">
-        <div className="section-header-center">
-          <h2>Why Partner with Kadali Dhaara?</h2>
-          <p>Empowering rural craftswomen while delivering export-grade natural utility products.</p>
-        </div>
-        <div className="features">
-          <div className="feature">
-            <ShieldCheck size={36} className="feature-icon" />
-            <h3>Handcrafted Authenticity</h3>
-            <p>Directly from skilled craftswomen of Pulivendula, Andhra Pradesh, using zero-chemical processing.</p>
-          </div>
-          <div className="feature">
-            <RefreshCw size={36} className="feature-icon" />
-            <h3>Fully Customizable for B2B</h3>
-            <p>Custom dimensions, laser/leather branding, custom gift packing, and tiered volume wholesale rates.</p>
-          </div>
-          <div className="feature">
-            <Truck size={36} className="feature-icon" />
-            <h3>Export-Ready Logistics</h3>
-            <p>Treated, fumigated, and moisture-sealed for dependable international and domestic bulk delivery.</p>
-          </div>
+
+      {/* Artisan Impact Banner */}
+      <section className="artisan-banner">
+        <div className="artisan-banner-content">
+          <h2>Rooted in Pulivendula, Andhra Pradesh</h2>
+          <p>Empowering rural women artisans and local farmers to deliver export-grade natural crafts, tableware, and farm produce.</p>
+          <Link to="/about" className="btn-secondary-outline">
+            Read Our Story
+          </Link>
         </div>
       </section>
     </div>

@@ -6,6 +6,7 @@ import CatalogFilters from '../components/CatalogFilters';
 import { useInquiry } from '../context/InquiryContext';
 import productsData from '../products_mapped.json';
 import { FileText, Sparkles } from 'lucide-react';
+import { filterAndSortProducts } from '../utils/filterProducts';
 
 const industryConfig = {
   'hotels': {
@@ -73,52 +74,17 @@ const IndustryPage = () => {
     return productsData.filter(p => p.industries && p.industries.includes(industryId));
   }, [industryId]);
 
-  const filteredProducts = useMemo(() => {
-    let result = [...industryProducts];
-
-    // Search query
-    if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase();
-      result = result.filter(p =>
-        p.name.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
-        (p.dimensions && p.dimensions.toLowerCase().includes(q))
-      );
-    }
-
-    // Category filter
-    if (selectedCategory !== 'All Categories') {
-      result = result.filter(p => p.category === selectedCategory);
-    }
-
-    // Material filter
-    if (selectedMaterial !== 'All Materials') {
-      if (selectedMaterial === 'Banana Bark') {
-        result = result.filter(p => p.name.toLowerCase().includes('bark') || (p.originalText && p.originalText.toLowerCase().includes('bark')));
-      } else if (selectedMaterial === 'Jute Blends') {
-        result = result.filter(p => p.name.toLowerCase().includes('jute') || p.category === 'Jute Products');
-      } else if (selectedMaterial === 'Banana Fiber') {
-        result = result.filter(p => !p.name.toLowerCase().includes('bark') && !p.name.toLowerCase().includes('jute'));
-      }
-    }
-
-    // Price range
-    result = result.filter(p => {
-      const priceNum = parseInt(String(p.price).replace(/[^0-9]/g, '')) || 0;
-      return priceNum >= selectedPriceRange.min && priceNum <= selectedPriceRange.max;
-    });
-
-    // Sort
-    if (sortBy === 'price_asc') {
-      result.sort((a, b) => (parseInt(String(a.price).replace(/[^0-9]/g, '')) || 0) - (parseInt(String(b.price).replace(/[^0-9]/g, '')) || 0));
-    } else if (sortBy === 'price_desc') {
-      result.sort((a, b) => (parseInt(String(b.price).replace(/[^0-9]/g, '')) || 0) - (parseInt(String(a.price).replace(/[^0-9]/g, '')) || 0));
-    } else if (sortBy === 'name_asc') {
-      result.sort((a, b) => a.name.localeCompare(b.name));
-    }
-
-    return result;
-  }, [industryProducts, searchQuery, selectedCategory, selectedMaterial, selectedPriceRange, sortBy]);
+  const filteredProducts = useMemo(
+    () =>
+      filterAndSortProducts(industryProducts, {
+        searchQuery,
+        selectedCategory,
+        selectedMaterial,
+        selectedPriceRange,
+        sortBy,
+      }),
+    [industryProducts, searchQuery, selectedCategory, selectedMaterial, selectedPriceRange, sortBy]
+  );
 
   const openLineSheet = () => {
     setLineSheetData({

@@ -87,7 +87,7 @@ const BulkOrders = () => {
             <div className="process-card">
               <div className="process-num">1</div>
               <h4>Assortment Selection & RFQ</h4>
-              <p>Browse our 47 products, add target items to your Quote Basket, or send custom sketch dimensions via WhatsApp or Email.</p>
+              <p>Browse our 88 products across all 6 verticals, add target items to your Quote Basket, or send custom specs via WhatsApp or Email.</p>
             </div>
 
             <div className="process-card">
@@ -131,7 +131,7 @@ const BulkOrders = () => {
             <h3>Order a Material & Texture Sample Kit</h3>
             <p>Experience the texture, braid quality, and finish of our banana bark, banana fiber, and jute materials firsthand before placing your volume order.</p>
             <a
-              href="https://wa.me/916366638040?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20would%20like%20to%20request%20a%20Material%20Sample%20Kit%20for%20my%20firm."
+              href="https://wa.me/919110251901?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20would%20like%20to%20request%20a%20Material%20Sample%20Kit%20for%20my%20firm."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-sample-kit"
@@ -150,12 +150,12 @@ const BulkOrders = () => {
 
           <div className="bulk-cta-actions">
             <a
-              href="https://wa.me/916366638040?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20am%20interested%20in%20discussing%20a%20bulk%20procurement%20order."
+              href="https://wa.me/919110251901?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20am%20interested%20in%20discussing%20a%20bulk%20procurement%20order."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-bulk-wa"
             >
-              <MessageCircle size={20} /> Chat with B2B Desk (+91 63666 38040)
+              <MessageCircle size={20} /> Chat with B2B Desk (+91 91102 51901)
             </a>
 
             <a
@@ -166,7 +166,7 @@ const BulkOrders = () => {
             </a>
 
             <Link to="/catalog" className="btn-bulk-catalog">
-              <FileText size={20} /> Browse 47 Products & Add to RFQ
+              <FileText size={20} /> Browse 88 Products &amp; Add to RFQ
             </Link>
           </div>
         </div>

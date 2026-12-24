@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ShoppingBag, Grid, Sparkles, PhoneCall, ChevronDown } from 'lucide-react';
+import { Menu, X, ShoppingBag, Grid, PhoneCall, ChevronDown } from 'lucide-react';
 import { useInquiry } from '../context/InquiryContext';
 
 const Navbar = () => {
@@ -9,11 +9,10 @@ const Navbar = () => {
   const { totalItemsCount, setIsDrawerOpen } = useInquiry();
   const location = useLocation();
 
-  // Close mobile drawer on route change
   useEffect(() => {
     setIsOpen(false);
     setIsIndustryOpenMobile(false);
-  }, [location.pathname]);
+  }, [location.pathname, location.search]);
 
   const closeMenu = () => {
     setIsOpen(false);
@@ -23,28 +22,35 @@ const Navbar = () => {
   return (
     <header className="navbar-wrapper">
       <div className="top-announcement-bar">
-        <span className="announcement-text">🌿 Direct from Artisans of Pulivendula, AP • 100% Eco-Friendly • Custom B2B & Export Orders</span>
-        <a href="https://wa.me/916366638040" target="_blank" rel="noopener noreferrer" className="top-wa-link">
-          <PhoneCall size={12} /> WhatsApp B2B Desk: +91 63666 38040
+        <span className="announcement-text">
+          🌿 Kadali Dhaara Naturals • Crafts, Biodegradable Packaging, Yarns, Dehydrated Foods, Spices & Dry Fruits • Bulk & Export Ready
+        </span>
+        <a href="https://wa.me/919110251901" target="_blank" rel="noopener noreferrer" className="top-wa-link">
+          <PhoneCall size={12} /> B2B & Bulk Desk: +91 91102 51901
         </a>
       </div>
 
       <nav className="navbar">
         <div className="nav-brand">
-          <Link to="/" onClick={closeMenu}>
-            <span className="brand-primary">Kadali Dhaara</span>
-            <span className="brand-sub">Naturals</span>
+          <Link to="/" onClick={closeMenu} className="brand-logo-link">
+            <img src="/images/logo-mark.jpg" alt="Kadali Dhaara Logo" className="nav-logo-img" />
+            <div className="brand-text-stack">
+              <span className="brand-primary">KadaliDhaara</span>
+              <span className="brand-sub">Naturals</span>
+            </div>
           </Link>
         </div>
 
-        {/* Mobile Backdrop */}
         {isOpen && <div className="nav-mobile-backdrop" onClick={closeMenu} />}
 
         <div className={`nav-links ${isOpen ? 'open' : ''}`}>
           <div className="mobile-nav-header">
-            <div>
-              <span className="brand-primary">Kadali Dhaara</span>
-              <span className="brand-sub">Naturals</span>
+            <div className="brand-logo-link">
+              <img src="/images/logo-mark.jpg" alt="Kadali Dhaara Logo" className="nav-logo-img" />
+              <div className="brand-text-stack">
+                <span className="brand-primary">KadaliDhaara</span>
+                <span className="brand-sub">Naturals</span>
+              </div>
             </div>
             <button className="btn-close-mobile-nav" onClick={closeMenu} aria-label="Close menu">
               <X size={24} />
@@ -56,25 +62,31 @@ const Navbar = () => {
           </Link>
 
           <Link to="/catalog" onClick={closeMenu} className={`catalog-link-highlight ${location.pathname === '/catalog' ? 'active' : ''}`}>
-            <Grid size={15} /> All Products (47)
+            <Grid size={15} /> All Products (88)
           </Link>
 
           <div className="dropdown">
-            <button 
-              className="dropbtn" 
+            <button
+              className="dropbtn"
               onClick={() => setIsIndustryOpenMobile(!isIndustryOpenMobile)}
               aria-expanded={isIndustryOpenMobile}
             >
-              Industries & Collections <ChevronDown size={14} className={`chevron-icon ${isIndustryOpenMobile ? 'rotated' : ''}`} />
+              Verticals & Industries <ChevronDown size={14} className={`chevron-icon ${isIndustryOpenMobile ? 'rotated' : ''}`} />
             </button>
             <div className={`dropdown-content ${isIndustryOpenMobile ? 'mobile-expanded' : ''}`}>
+              <Link to="/catalog?category=Biodegradable%20Tableware" onClick={closeMenu}>Biodegradable Tableware & Packaging</Link>
+              <Link to="/catalog?category=Banana%20Fibre%20%26%20Yarn" onClick={closeMenu}>Banana Fibre & Yarns</Link>
+              <Link to="/catalog?category=Dehydrated%20Veg%20%26%20Fruit" onClick={closeMenu}>Dehydrated Veg & Fruit Powders</Link>
+              <Link to="/catalog?category=Spice%20Powders" onClick={closeMenu}>Premium Indian Spice Powders</Link>
+              <Link to="/catalog?category=Dry%20Fruits%20%26%20Nuts" onClick={closeMenu}>Premium Dry Fruits & Nuts</Link>
+              <div className="dropdown-divider" />
               <Link to="/industry/hotels" onClick={closeMenu}>Hotels, Resorts & Homestays</Link>
+              <Link to="/industry/food" onClick={closeMenu}>Food Brands & Cloud Kitchens</Link>
               <Link to="/industry/corporate" onClick={closeMenu}>Corporate Gifting</Link>
               <Link to="/industry/weddings" onClick={closeMenu}>Weddings & Events</Link>
               <Link to="/industry/lifestyle" onClick={closeMenu}>Lifestyle & Home Decor</Link>
-              <Link to="/industry/food" onClick={closeMenu}>Organic & Premium Food Brands</Link>
               <Link to="/industry/wellness" onClick={closeMenu}>Ayurveda / Wellness / Yoga</Link>
-              <Link to="/industry/interiors" onClick={closeMenu}>Interior Designers & Decor Studios</Link>
+              <Link to="/industry/interiors" onClick={closeMenu}>Interior Designers & Studios</Link>
             </div>
           </div>
 
@@ -90,9 +102,8 @@ const Navbar = () => {
             Contact
           </Link>
 
-          {/* Mobile Bottom Quick Contact */}
           <div className="mobile-nav-footer">
-            <a href="https://wa.me/916366638040" target="_blank" rel="noopener noreferrer" className="btn-mobile-wa">
+            <a href="https://wa.me/919110251901" target="_blank" rel="noopener noreferrer" className="btn-mobile-wa">
               <PhoneCall size={16} /> WhatsApp Inquiry Desk
             </a>
           </div>
@@ -110,8 +121,8 @@ const Navbar = () => {
             {totalItemsCount > 0 && <span className="nav-badge-pill">{totalItemsCount}</span>}
           </button>
 
-          <button 
-            className="menu-icon-btn" 
+          <button
+            className="menu-icon-btn"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle navigation menu"
           >

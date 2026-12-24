@@ -30,12 +30,12 @@ const Contact = () => {
                 <h3>WhatsApp Direct B2B Desk</h3>
                 <p>Instant quoting, catalog inquiries, and sample tracking.</p>
                 <a 
-                  href="https://wa.me/916366638040?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20would%20like%20to%20connect%20with%20your%20B2B%20Desk." 
+                  href="https://wa.me/919110251901?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20would%20like%20to%20connect%20with%20your%20B2B%20Desk." 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="channel-action-btn wa-btn"
                 >
-                  Chat: +91 63666 38040 &rarr;
+                  Chat: +91 91102 51901 &rarr;
                 </a>
               </div>
             </div>
@@ -91,7 +91,7 @@ const Contact = () => {
 
             <div className="assistant-action-row">
               <Link to="/catalog" className="btn-assistant-catalog">
-                Explore Full 47-Product Catalog
+                Explore Full 88-Product Catalog
               </Link>
             </div>
           </div>

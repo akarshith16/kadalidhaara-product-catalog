@@ -144,11 +144,11 @@ const About = () => {
       {/* CTA Section */}
       <section className="about-cta-section">
         <div className="about-cta-card">
-          <h2>Ready to Explore Our 47 Handcrafted Creations?</h2>
-          <p>Browse our complete catalog or request custom line sheets for your hospitality, corporate, or interior design project.</p>
+          <h2>Ready to Explore Our 88 Natural &amp; Handcrafted Creations?</h2>
+          <p>Browse our unified catalog across crafts, biodegradable tableware, yarns, dehydrated foods, spices, and dry fruits.</p>
           <div className="cta-buttons-row">
             <Link to="/catalog" className="btn-cta-primary">
-              Browse Full Catalog (47 Items) &rarr;
+              Browse Full Catalog (88 Items) &rarr;
             </Link>
             <Link to="/bulk-orders" className="btn-cta-secondary">
               Wholesale & Custom Sourcing

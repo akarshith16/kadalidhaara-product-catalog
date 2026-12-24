@@ -56,7 +56,7 @@ const InquiryDrawer = () => {
   const handleWhatsAppSend = () => {
     const message = generateWhatsAppMessage();
     // WhatsApp contact for Kadali Dhaara Naturals
-    window.open(`https://wa.me/916366638040?text=${message}`, '_blank');
+    window.open(`https://wa.me/919110251901?text=${message}`, '_blank');
   };
 
   const handleEmailSend = () => {

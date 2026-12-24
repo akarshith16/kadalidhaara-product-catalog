@@ -1,8 +1,13 @@
 import React from 'react';
-import { Search, RotateCcw, FileText, Sparkles } from 'lucide-react';
+import { Search, RotateCcw, FileText } from 'lucide-react';
 
 const categories = [
   'All Categories',
+  'Biodegradable Tableware',
+  'Banana Fibre & Yarn',
+  'Dehydrated Veg & Fruit',
+  'Spice Powders',
+  'Dry Fruits & Nuts',
   'Baskets & Trays',
   'Mats & Covers',
   'Bags & Handbags',
@@ -15,14 +20,16 @@ const materials = [
   'All Materials',
   'Banana Fiber',
   'Banana Bark',
-  'Jute Blends'
+  'Jute Blends',
+  'Rice Husk & Natural Fiber',
+  'Natural Foods & Spices'
 ];
 
 const priceRanges = [
   { label: 'All Prices', min: 0, max: Infinity },
-  { label: 'Under ₹300', min: 0, max: 300 },
-  { label: '₹300 - ₹750', min: 300, max: 750 },
-  { label: '₹750 - ₹1,200', min: 750, max: 1200 },
+  { label: 'Under ₹100', min: 0, max: 100 },
+  { label: '₹100 - ₹500', min: 100, max: 500 },
+  { label: '₹500 - ₹1,200', min: 500, max: 1200 },
   { label: '₹1,200+', min: 1200, max: Infinity }
 ];
 
@@ -57,13 +64,12 @@ const CatalogFilters = ({
 
   return (
     <div className="catalog-filters-container">
-      {/* Top Search, Sort, Line Sheet & Results Row */}
       <div className="filters-top-bar">
         <div className="search-input-wrapper">
           <Search size={18} className="search-icon" />
           <input
             type="text"
-            placeholder="Search 47 products (e.g. Planter, Bag, Mat, Fruit Tray, Pooja...)"
+            placeholder="Search 88 products (e.g. Biriyani Box, Yarn, Turmeric, Almonds, Planter, Tray...)"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />
@@ -102,7 +108,6 @@ const CatalogFilters = ({
         </div>
       </div>
 
-      {/* Category Pills Bar */}
       <div className="category-pills-bar">
         {categories.map(cat => (
           <button
@@ -115,10 +120,9 @@ const CatalogFilters = ({
         ))}
       </div>
 
-      {/* Secondary Filter Tags: Material & Price */}
       <div className="secondary-filters-bar">
         <div className="filter-group-inline">
-          <span className="filter-label">Material:</span>
+          <span className="filter-label">Material / Line:</span>
           {materials.map(mat => (
             <button
               key={mat}
