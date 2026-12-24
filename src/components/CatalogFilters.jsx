@@ -1,12 +1,11 @@
 import React from 'react';
-import { Search, RotateCcw, FileText } from 'lucide-react';
+import { Search, RotateCcw } from 'lucide-react';
 
 const categories = [
   'All Categories',
   'Biodegradable Tableware',
   'Banana Fibre & Yarn',
   'Dehydrated Veg & Fruit',
-  'Spice Powders',
   'Dry Fruits & Nuts',
   'Baskets & Trays',
   'Mats & Covers',
@@ -22,7 +21,7 @@ const materials = [
   'Banana Bark',
   'Jute Blends',
   'Rice Husk & Natural Fiber',
-  'Natural Foods & Spices'
+  'Dehydrated & Dry Fruits'
 ];
 
 const priceRanges = [
@@ -34,7 +33,7 @@ const priceRanges = [
 ];
 
 const sortOptions = [
-  { label: 'Featured / Recommended', value: 'featured' },
+  { label: 'Featured', value: 'featured' },
   { label: 'Price: Low to High', value: 'price_asc' },
   { label: 'Price: High to Low', value: 'price_desc' },
   { label: 'Name: A to Z', value: 'name_asc' }
@@ -52,8 +51,7 @@ const CatalogFilters = ({
   sortBy,
   setSortBy,
   totalResults,
-  onReset,
-  openLineSheet
+  onReset
 }) => {
   const isFiltered =
     searchQuery !== '' ||
@@ -69,7 +67,7 @@ const CatalogFilters = ({
           <Search size={18} className="search-icon" />
           <input
             type="text"
-            placeholder="Search 88 products (e.g. Biriyani Box, Yarn, Turmeric, Almonds, Planter, Tray...)"
+            placeholder="Search 80 products (e.g. Parcel Box, Almonds, Yarn, Onion Flakes, Basket...)"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />
@@ -80,7 +78,7 @@ const CatalogFilters = ({
 
         <div className="sort-and-results">
           <span className="results-count">
-            <strong>{totalResults}</strong> items
+            <strong>{totalResults}</strong> products
           </span>
 
           <div className="sort-selector">
@@ -92,13 +90,6 @@ const CatalogFilters = ({
               ))}
             </select>
           </div>
-
-          {openLineSheet && (
-            <button className="btn-linesheet-compact" onClick={openLineSheet} title="Download or print wholesale PDF line sheet">
-              <FileText size={15} />
-              <span className="linesheet-btn-text">Line Sheet PDF</span>
-            </button>
-          )}
 
           {isFiltered && (
             <button className="btn-reset-filters" onClick={onReset} title="Reset all filters">
@@ -122,7 +113,7 @@ const CatalogFilters = ({
 
       <div className="secondary-filters-bar">
         <div className="filter-group-inline">
-          <span className="filter-label">Material / Line:</span>
+          <span className="filter-label">Material:</span>
           {materials.map(mat => (
             <button
               key={mat}

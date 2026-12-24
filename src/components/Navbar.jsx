@@ -1,32 +1,31 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ShoppingBag, Grid, PhoneCall, ChevronDown } from 'lucide-react';
+import { Menu, X, ShoppingBag, PhoneCall } from 'lucide-react';
 import { useInquiry } from '../context/InquiryContext';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [isIndustryOpenMobile, setIsIndustryOpenMobile] = useState(false);
-  const { totalItemsCount, setIsDrawerOpen } = useInquiry();
+  const { basket, setIsDrawerOpen } = useInquiry();
   const location = useLocation();
+
+  const cartItemCount = basket.reduce((sum, item) => sum + item.quantity, 0);
 
   useEffect(() => {
     setIsOpen(false);
-    setIsIndustryOpenMobile(false);
   }, [location.pathname, location.search]);
 
-  const closeMenu = () => {
-    setIsOpen(false);
-    setIsIndustryOpenMobile(false);
-  };
+  const closeMenu = () => setIsOpen(false);
+
+  const isShopActive = location.pathname === '/shop' || location.pathname === '/catalog';
 
   return (
     <header className="navbar-wrapper">
       <div className="top-announcement-bar">
         <span className="announcement-text">
-          🌿 Kadali Dhaara Naturals • Crafts, Biodegradable Packaging, Yarns, Dehydrated Foods, Spices & Dry Fruits • Bulk & Export Ready
+          🌿 100% Natural, Biodegradable &amp; Handcrafted • Pan-India Shipping
         </span>
         <a href="https://wa.me/919110251901" target="_blank" rel="noopener noreferrer" className="top-wa-link">
-          <PhoneCall size={12} /> B2B & Bulk Desk: +91 91102 51901
+          <PhoneCall size={12} /> Order / Support: +91 91102 51901
         </a>
       </div>
 
@@ -61,34 +60,9 @@ const Navbar = () => {
             Home
           </Link>
 
-          <Link to="/catalog" onClick={closeMenu} className={`catalog-link-highlight ${location.pathname === '/catalog' ? 'active' : ''}`}>
-            <Grid size={15} /> All Products (88)
+          <Link to="/shop" onClick={closeMenu} className={isShopActive ? 'active' : ''}>
+            Shop
           </Link>
-
-          <div className="dropdown">
-            <button
-              className="dropbtn"
-              onClick={() => setIsIndustryOpenMobile(!isIndustryOpenMobile)}
-              aria-expanded={isIndustryOpenMobile}
-            >
-              Verticals & Industries <ChevronDown size={14} className={`chevron-icon ${isIndustryOpenMobile ? 'rotated' : ''}`} />
-            </button>
-            <div className={`dropdown-content ${isIndustryOpenMobile ? 'mobile-expanded' : ''}`}>
-              <Link to="/catalog?category=Biodegradable%20Tableware" onClick={closeMenu}>Biodegradable Tableware & Packaging</Link>
-              <Link to="/catalog?category=Banana%20Fibre%20%26%20Yarn" onClick={closeMenu}>Banana Fibre & Yarns</Link>
-              <Link to="/catalog?category=Dehydrated%20Veg%20%26%20Fruit" onClick={closeMenu}>Dehydrated Veg & Fruit Powders</Link>
-              <Link to="/catalog?category=Spice%20Powders" onClick={closeMenu}>Premium Indian Spice Powders</Link>
-              <Link to="/catalog?category=Dry%20Fruits%20%26%20Nuts" onClick={closeMenu}>Premium Dry Fruits & Nuts</Link>
-              <div className="dropdown-divider" />
-              <Link to="/industry/hotels" onClick={closeMenu}>Hotels, Resorts & Homestays</Link>
-              <Link to="/industry/food" onClick={closeMenu}>Food Brands & Cloud Kitchens</Link>
-              <Link to="/industry/corporate" onClick={closeMenu}>Corporate Gifting</Link>
-              <Link to="/industry/weddings" onClick={closeMenu}>Weddings & Events</Link>
-              <Link to="/industry/lifestyle" onClick={closeMenu}>Lifestyle & Home Decor</Link>
-              <Link to="/industry/wellness" onClick={closeMenu}>Ayurveda / Wellness / Yoga</Link>
-              <Link to="/industry/interiors" onClick={closeMenu}>Interior Designers & Studios</Link>
-            </div>
-          </div>
 
           <Link to="/bulk-orders" onClick={closeMenu} className={location.pathname === '/bulk-orders' ? 'active' : ''}>
             Bulk Orders
@@ -104,7 +78,7 @@ const Navbar = () => {
 
           <div className="mobile-nav-footer">
             <a href="https://wa.me/919110251901" target="_blank" rel="noopener noreferrer" className="btn-mobile-wa">
-              <PhoneCall size={16} /> WhatsApp Inquiry Desk
+              <PhoneCall size={16} /> WhatsApp Us: +91 91102 51901
             </a>
           </div>
         </div>
@@ -113,12 +87,12 @@ const Navbar = () => {
           <button
             className="btn-nav-rfq"
             onClick={() => setIsDrawerOpen(true)}
-            title="View Quote Request Basket"
-            aria-label="View Quote Request Basket"
+            title="Open Shopping Cart"
+            aria-label="Open Shopping Cart"
           >
             <ShoppingBag size={18} />
-            <span className="nav-rfq-text">Quote Basket</span>
-            {totalItemsCount > 0 && <span className="nav-badge-pill">{totalItemsCount}</span>}
+            <span className="nav-rfq-text">Cart</span>
+            {cartItemCount > 0 && <span className="nav-badge-pill">{cartItemCount}</span>}
           </button>
 
           <button

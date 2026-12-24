@@ -3852,3 +3852,107 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   5-CATEGORY E-COMMERCE GRID, SINGLE ADD-TO-CART & BULK CALLOUT
+   ========================================================================== */
+.verticals-grid-5 {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.card-actions-single {
+  margin-top: 0.75rem;
+}
+
+.card-actions-single .btn-card-rfq {
+  width: 100%;
+  justify-content: center;
+}
+
+.bulk-callout-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2rem 5% 3rem;
+}
+
+.bulk-callout-card {
+  background: var(--dark-color);
+  color: #FDFCF9;
+  border-radius: 20px;
+  padding: 2.5rem 2.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.bulk-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #D9A07B;
+  margin-bottom: 0.5rem;
+}
+
+.bulk-callout-text h2 {
+  color: #FDFCF9;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  margin-bottom: 0.5rem;
+}
+
+.bulk-callout-text p {
+  color: rgba(253, 252, 249, 0.8);
+  max-width: 600px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.bulk-callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+.btn-bulk-wa-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid rgba(253, 252, 249, 0.35);
+  color: #FDFCF9;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.btn-bulk-wa-outline:hover {
+  background: rgba(253, 252, 249, 0.12);
+}
+
+@media (max-width: 1180px) {
+  .verticals-grid-5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .verticals-grid-5 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .bulk-callout-card {
+    padding: 1.75rem 1.5rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .verticals-grid-5 {
+    grid-template-columns: 1fr;
+  }
+}

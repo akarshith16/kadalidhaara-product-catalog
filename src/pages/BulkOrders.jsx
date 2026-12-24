@@ -87,7 +87,7 @@ const BulkOrders = () => {
             <div className="process-card">
               <div className="process-num">1</div>
               <h4>Assortment Selection & RFQ</h4>
-              <p>Browse our 88 products across all 6 verticals, add target items to your Quote Basket, or send custom specs via WhatsApp or Email.</p>
+              <p>Browse our 80 products across crafts, tableware, yarns, dehydrated produce, and dry fruits, or send custom specs via WhatsApp or Email.</p>
             </div>
 
             <div className="process-card">
@@ -165,8 +165,8 @@ const BulkOrders = () => {
               <Mail size={20} /> Email RFQ (kadalidhaara@gmail.com)
             </a>
 
-            <Link to="/catalog" className="btn-bulk-catalog">
-              <FileText size={20} /> Browse 88 Products &amp; Add to RFQ
+            <Link to="/shop" className="btn-bulk-catalog">
+              <FileText size={20} /> Browse Full Store (80 Items)
             </Link>
           </div>
         </div>

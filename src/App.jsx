@@ -4,7 +4,6 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Catalog from './pages/Catalog';
-import IndustryPage from './pages/IndustryPage';
 import BulkOrders from './pages/BulkOrders';
 import About from './pages/About';
 import Contact from './pages/Contact';
@@ -31,16 +30,16 @@ function App() {
           <main className="main-content">
             <Routes>
               <Route path="/" element={<Home />} />
+              <Route path="/shop" element={<Catalog />} />
               <Route path="/catalog" element={<Catalog />} />
-              <Route path="/industry/:industryId" element={<IndustryPage />} />
               <Route path="/bulk-orders" element={<BulkOrders />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="*" element={<Home />} />
             </Routes>
           </main>
           <Footer />
 
-          {/* Global Interactive Modals & Floating Components */}
           <InquiryDrawer />
           <ProductQuickView />
           <LineSheetModal />

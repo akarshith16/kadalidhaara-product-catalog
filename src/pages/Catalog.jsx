@@ -4,14 +4,10 @@ import allProductsData from '../products_mapped.json';
 import ProductCard from '../components/ProductCard';
 import CatalogFilters from '../components/CatalogFilters';
 import HeroSection from '../components/HeroSection';
-import { useInquiry } from '../context/InquiryContext';
-import { FileText } from 'lucide-react';
 import { filterAndSortProducts } from '../utils/filterProducts';
 
 const Catalog = () => {
-  const { setLineSheetData } = useInquiry();
   const [searchParams, setSearchParams] = useSearchParams();
-
   const initialCategory = searchParams.get('category') || 'All Categories';
 
   const [searchQuery, setSearchQuery] = useState('');
@@ -28,7 +24,7 @@ const Catalog = () => {
   }, [searchParams]);
 
   useEffect(() => {
-    document.title = `Full Product Catalog (${allProductsData.length} Items) | Kadali Dhaara Naturals`;
+    document.title = `Shop All Products (${allProductsData.length}) | Kadali Dhaara Naturals`;
   }, []);
 
   const handleReset = () => {
@@ -52,33 +48,15 @@ const Catalog = () => {
     [searchQuery, selectedCategory, selectedMaterial, selectedPriceRange, sortBy]
   );
 
-  const openLineSheet = () => {
-    setLineSheetData({
-      title: selectedCategory !== 'All Categories' ? selectedCategory : 'Full Wholesale Collection',
-      subtitle: `Curated assortment of ${filteredProducts.length} natural & sustainable products`,
-      products: filteredProducts,
-    });
-  };
-
   return (
     <div className="catalog-master-page">
       <HeroSection
-        title="Complete Natural Product Collection"
-        subtitle={`${allProductsData.length} Sustainable, Export-Ready Crafts, Biodegradable Packaging, Yarns, Spices & Dry Fruits`}
+        title="Shop Kadali Dhaara"
+        subtitle="Browse all 80 natural products — handcrafted banana-fibre decor, biodegradable tableware, yarns, dehydrated produce & dry fruits."
         imageClass="hero-home"
       />
 
-      <div className="catalog-content-container">
-        <div className="catalog-action-banner">
-          <div className="banner-text">
-            <h3>Master B2B &amp; Wholesale Catalog</h3>
-            <p>Click any product to view unit prices, MOQs, or add directly to your RFQ Quote Basket.</p>
-          </div>
-          <button className="btn-download-linesheet" onClick={openLineSheet}>
-            <FileText size={16} /> View &amp; Print Line Sheet ({filteredProducts.length} items)
-          </button>
-        </div>
-
+      <div className="catalog-content-container" style={{ paddingTop: '2rem' }}>
         <CatalogFilters
           searchQuery={searchQuery}
           setSearchQuery={setSearchQuery}
@@ -92,7 +70,6 @@ const Catalog = () => {
           setSortBy={setSortBy}
           totalResults={filteredProducts.length}
           onReset={handleReset}
-          openLineSheet={openLineSheet}
         />
 
         <div className="catalog-grid-wrapper">

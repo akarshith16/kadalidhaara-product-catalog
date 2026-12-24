@@ -90,8 +90,8 @@ const Contact = () => {
             </ul>
 
             <div className="assistant-action-row">
-              <Link to="/catalog" className="btn-assistant-catalog">
-                Explore Full 88-Product Catalog
+              <Link to="/shop" className="btn-assistant-catalog">
+                Shop All 80 Products
               </Link>
             </div>
           </div>

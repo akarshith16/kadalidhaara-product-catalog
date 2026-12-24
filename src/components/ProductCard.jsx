@@ -1,51 +1,27 @@
 import React, { useState } from 'react';
 import { useInquiry } from '../context/InquiryContext';
-import { Plus, Check, MessageCircle, Eye, Sparkles } from 'lucide-react';
+import { Plus, Check, Eye } from 'lucide-react';
 
-const ProductCard = ({ product, industryContext }) => {
+const ProductCard = ({ product }) => {
   const { addToBasket, setQuickViewProduct } = useInquiry();
   const [isAdded, setIsAdded] = useState(false);
 
-  const isBulkQuote = String(product.price).toLowerCase().includes('bulk');
-  const unitLabel = product.unit && product.unit !== 'bulk' ? product.unit : 'pc';
-  const moqLabel = product.moq || 'MOQ: 25 pcs';
+  const unitLabel = product.unit || 'pc';
 
-  const handleAddToBasket = (e) => {
+  const handleAddToCart = (e) => {
     e.stopPropagation();
-    addToBasket(product, 50);
+    addToBasket(product, 1);
     setIsAdded(true);
     setTimeout(() => setIsAdded(false), 1200);
   };
 
-  const handleWhatsApp = (e) => {
-    e.stopPropagation();
-    const priceInfo = isBulkQuote ? 'Bulk Quote Requested' : `₹${product.price}/${unitLabel}`;
-    const text = encodeURIComponent(
-      `Hi Kadali Dhaara Team,\n\nI would like to inquire about *${product.name}* (Ref: #KD-${String(product.id).padStart(3, '0')}).\nPrice: ${priceInfo}\nSpecs: ${product.dimensions || 'Standard'}\n\nPlease share MOQ, volume rates, and lead times.`
-    );
-    window.open(`https://wa.me/919110251901?text=${text}`, '_blank');
-  };
-
-  const openQuickView = () => {
-    setQuickViewProduct(product);
-  };
-
-  // Determine craft/material badge
-  const isBark = product.name.toLowerCase().includes('bark') || (product.originalText && product.originalText.toLowerCase().includes('bark'));
-  const craftTag = product.material || (isBark ? 'Banana Bark' : 'Banana Fiber');
-
   return (
-    <div className="product-card" onClick={openQuickView} title="Click to view specifications & bulk tiers">
+    <div className="product-card" onClick={() => setQuickViewProduct(product)} title="View product details">
       <div className="product-image-container">
         <img src={`/${product.image}`} alt={product.name} loading="lazy" />
 
-        <div className="card-top-badges">
-          <span className="badge-craft">{craftTag}</span>
-          <span className="badge-custom">100% Natural</span>
-        </div>
-
         <div className="quick-view-hover-btn">
-          <Eye size={16} /> Quick View
+          <Eye size={15} /> Quick View
         </div>
       </div>
 
@@ -58,53 +34,31 @@ const ProductCard = ({ product, industryContext }) => {
         <h3 className="card-title">{product.name}</h3>
 
         <div className="card-spec-row">
-          <span className="dimensions">{product.dimensions ? `Spec: ${product.dimensions}` : 'Custom Sizes Available'}</span>
+          <span className="dimensions">{product.dimensions || 'Standard Natural Grade'}</span>
         </div>
 
         <div className="card-price-row">
           <div className="price-tag">
-            {isBulkQuote ? (
-              <span className="bulk-quote-pill">Bulk Quote</span>
-            ) : (
-              <>
-                <span className="currency">₹</span>
-                <span className="amount">{product.price}</span>
-                <span className="unit">/{unitLabel}</span>
-              </>
-            )}
+            <span className="currency">₹</span>
+            <span className="amount">{product.price}</span>
+            <span className="unit">/{unitLabel}</span>
           </div>
-          <span className="moq-tag">{moqLabel.startsWith('MOQ') ? moqLabel : `MOQ: ${moqLabel}`}</span>
         </div>
 
-        {industryContext && (
-          <p className="industry-context-note">
-            <Sparkles size={12} /> Curated for {industryContext.replace('-', ' ')}
-          </p>
-        )}
-
-        <div className="card-actions-grid" onClick={(e) => e.stopPropagation()}>
+        <div className="card-actions-single" onClick={(e) => e.stopPropagation()}>
           <button
             className={`btn-card-rfq ${isAdded ? 'added' : ''}`}
-            onClick={handleAddToBasket}
-            title="Add to wholesale RFQ basket"
+            onClick={handleAddToCart}
           >
             {isAdded ? (
               <>
-                <Check size={15} /> Added
+                <Check size={15} /> Added to Cart
               </>
             ) : (
               <>
-                <Plus size={15} /> Add to RFQ
+                <Plus size={15} /> Add to Cart
               </>
             )}
-          </button>
-
-          <button
-            className="btn-card-wa"
-            onClick={handleWhatsApp}
-            title="Direct WhatsApp inquiry"
-          >
-            <MessageCircle size={16} />
           </button>
         </div>
       </div>

@@ -12,7 +12,8 @@
       "hotels",
       "food"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 2,
@@ -28,7 +29,8 @@
       "weddings",
       "food"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 3,
@@ -43,7 +45,8 @@
       "hotels",
       "food"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 4,
@@ -59,7 +62,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 8,
@@ -75,7 +79,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 10,
@@ -91,7 +96,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 13,
@@ -105,7 +111,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 15,
@@ -120,7 +127,8 @@
       "corporate",
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 16,
@@ -136,7 +144,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 18,
@@ -150,7 +159,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 19,
@@ -164,7 +174,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 20,
@@ -180,7 +191,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 22,
@@ -194,7 +206,8 @@
     "industries": [
       "hotels"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 23,
@@ -209,7 +222,8 @@
       "hotels",
       "food"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 27,
@@ -224,7 +238,8 @@
       "corporate",
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 28,
@@ -240,7 +255,8 @@
       "weddings",
       "food"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 29,
@@ -255,7 +271,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 30,
@@ -271,21 +288,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
-  },
-  {
-    "id": 322,
-    "page": 33,
-    "name": "Jute-Accented Executive Document Folder",
-    "price": "275",
-    "dimensions": "Width 21” / Height 14 “",
-    "category": "Jute Products",
-    "image": "images/page_33_img_1.jpeg",
-    "originalText": "Product Name : File Folder \nPrice : 275",
-    "industries": [
-      "corporate"
-    ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 33,
@@ -301,7 +305,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 40,
@@ -317,7 +322,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 47,
@@ -331,7 +337,8 @@
     "industries": [
       "weddings"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 48,
@@ -345,7 +352,8 @@
     "industries": [
       "weddings"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 54,
@@ -359,7 +367,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 55,
@@ -373,7 +382,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 56,
@@ -387,7 +397,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 57,
@@ -402,7 +413,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 67,
@@ -418,7 +430,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 69,
@@ -434,7 +447,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 70,
@@ -450,7 +464,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 71,
@@ -464,7 +479,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 72,
@@ -478,7 +494,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 73,
@@ -492,7 +509,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 75,
@@ -508,7 +526,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 77,
@@ -523,7 +542,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 81,
@@ -538,7 +558,8 @@
       "hotels",
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 82,
@@ -554,7 +575,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 85,
@@ -570,7 +592,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 86,
@@ -586,7 +609,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 87,
@@ -602,7 +626,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 90,
@@ -616,7 +641,8 @@
     "industries": [
       "lifestyle"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 94,
@@ -631,7 +657,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 95,
@@ -646,7 +673,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 100,
@@ -660,7 +688,8 @@
     "industries": [
       "hotels"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 102,
@@ -675,7 +704,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 104,
@@ -691,7 +721,8 @@
       "wellness",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 107,
@@ -706,7 +737,8 @@
       "lifestyle",
       "interiors"
     ],
-    "vertical": "Handcrafted Banana Fibre"
+    "vertical": "Handcrafted Banana Fibre",
+    "unit": "pc"
   },
   {
     "id": 114,
@@ -717,8 +749,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "100 pcs",
-    "image": "images/products/pkg-soup-bowls.jpg",
+    "image": "images/products/ecom-round-parcel-box.jpg",
     "industries": [
       "food",
       "hotels",
@@ -735,8 +766,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "100 pcs",
-    "image": "images/products/pkg-utility-containers.jpg",
+    "image": "images/products/ecom-rect-parcel-box.jpg",
     "industries": [
       "food",
       "hotels",
@@ -753,8 +783,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "100 pcs",
-    "image": "images/products/pkg-biriyani-boxes.jpg",
+    "image": "images/products/ecom-round-parcel-box.jpg",
     "industries": [
       "food",
       "hotels",
@@ -771,8 +800,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-soup-bowls.jpg",
+    "image": "images/products/ecom-bowl-spoon.jpg",
     "industries": [
       "food",
       "hotels",
@@ -789,8 +817,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-meal-trays.jpg",
+    "image": "images/products/ecom-square-plates.jpg",
     "industries": [
       "food",
       "hotels",
@@ -807,8 +834,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-meal-trays.jpg",
+    "image": "images/products/ecom-square-plates.jpg",
     "industries": [
       "food",
       "hotels",
@@ -825,8 +851,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-meal-trays.jpg",
+    "image": "images/products/ecom-square-plates.jpg",
     "industries": [
       "food",
       "hotels",
@@ -843,8 +868,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "500 pcs",
-    "image": "images/products/pkg-soup-bowls.jpg",
+    "image": "images/products/ecom-tea-cup.jpg",
     "industries": [
       "food",
       "hotels",
@@ -862,8 +886,7 @@
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "500 pcs",
-    "image": "images/products/pkg-utility-containers.jpg",
+    "image": "images/products/ecom-bowl-spoon.jpg",
     "industries": [
       "food",
       "hotels",
@@ -874,14 +897,13 @@
   {
     "id": 123,
     "name": "Durable Stackable Meal Trays",
-    "price": "Bulk Quote",
-    "unit": "bulk",
-    "dimensions": "Multi-Compartment / Custom",
+    "price": "18",
+    "unit": "pc",
+    "dimensions": "Multi-Compartment",
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-meal-trays.jpg",
+    "image": "images/products/ecom-meal-tray.jpg",
     "industries": [
       "food",
       "hotels",
@@ -892,14 +914,13 @@
   {
     "id": 124,
     "name": "Biriyani & Meal Boxes (Embossed Lids)",
-    "price": "Bulk Quote",
-    "unit": "bulk",
-    "dimensions": "500 ml / 750 ml / 1000 ml",
+    "price": "20",
+    "unit": "pc",
+    "dimensions": "500 ml / 750 ml",
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-biriyani-meal-boxes.jpg",
+    "image": "images/products/ecom-rect-parcel-box.jpg",
     "industries": [
       "food",
       "hotels"
@@ -909,14 +930,13 @@
   {
     "id": 125,
     "name": "Clamshell Takeaway Containers",
-    "price": "Bulk Quote",
-    "unit": "bulk",
-    "dimensions": "Standard / Heavy-Duty",
+    "price": "16",
+    "unit": "pc",
+    "dimensions": "Standard Hinged",
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-clamshell-containers.jpg",
+    "image": "images/products/ecom-meal-tray.jpg",
     "industries": [
       "food",
       "hotels"
@@ -926,14 +946,13 @@
   {
     "id": 126,
     "name": "Heavy-Duty Utility Food Containers",
-    "price": "Bulk Quote",
-    "unit": "bulk",
-    "dimensions": "Deep Square / Custom",
+    "price": "15",
+    "unit": "pc",
+    "dimensions": "Deep Square",
     "category": "Biodegradable Tableware",
     "vertical": "Biodegradable Tableware",
     "material": "Rice Husk & Natural Fiber",
-    "moq": "200 pcs",
-    "image": "images/products/pkg-utility-containers.jpg",
+    "image": "images/products/ecom-rect-parcel-box.jpg",
     "industries": [
       "food",
       "hotels"
@@ -943,14 +962,13 @@
   {
     "id": 127,
     "name": "Raw Banana Fibre (High Tensile)",
-    "price": "Bulk Quote",
+    "price": "450",
     "unit": "kg",
-    "dimensions": "Bulk Bales (25 kg+)",
+    "dimensions": "1 kg Pack",
     "category": "Banana Fibre & Yarn",
     "vertical": "Banana Fibre & Yarn",
     "material": "100% Banana Fibre",
-    "moq": "25 kg",
-    "image": "images/products/yarn-raw-fibre.jpg",
+    "image": "images/products/ecom-banana-yarn.jpg",
     "industries": [
       "interiors",
       "lifestyle"
@@ -960,14 +978,13 @@
   {
     "id": 128,
     "name": "Natural Blend Yarn (Banana & Cotton)",
-    "price": "Bulk Quote",
+    "price": "520",
     "unit": "kg",
-    "dimensions": "Cones / Skeins",
+    "dimensions": "1 kg Cone / Skein",
     "category": "Banana Fibre & Yarn",
     "vertical": "Banana Fibre & Yarn",
     "material": "Banana & Cotton Blend",
-    "moq": "25 kg",
-    "image": "images/products/yarn-natural-blend.jpg",
+    "image": "images/products/ecom-banana-yarn.jpg",
     "industries": [
       "lifestyle",
       "interiors"
@@ -977,14 +994,13 @@
   {
     "id": 129,
     "name": "Colored Blend Yarn Skeins (Naturally Dyed)",
-    "price": "Bulk Quote",
+    "price": "580",
     "unit": "kg",
-    "dimensions": "Hanks / Skeins",
+    "dimensions": "1 kg Hanks / Skeins",
     "category": "Banana Fibre & Yarn",
     "vertical": "Banana Fibre & Yarn",
     "material": "Banana & Cotton Blend",
-    "moq": "25 kg",
-    "image": "images/products/yarn-colored-skains.jpg",
+    "image": "images/products/ecom-banana-yarn.jpg",
     "industries": [
       "lifestyle",
       "interiors"
@@ -994,14 +1010,13 @@
   {
     "id": 130,
     "name": "Colored Blend Yarn Cones",
-    "price": "Bulk Quote",
+    "price": "550",
     "unit": "kg",
-    "dimensions": "Industrial Cones",
+    "dimensions": "1 kg Cone",
     "category": "Banana Fibre & Yarn",
     "vertical": "Banana Fibre & Yarn",
     "material": "Banana & Cotton Blend",
-    "moq": "25 kg",
-    "image": "images/products/yarn-colored-cones.jpg",
+    "image": "images/products/ecom-banana-yarn.jpg",
     "industries": [
       "lifestyle",
       "interiors"
@@ -1011,14 +1026,13 @@
   {
     "id": 131,
     "name": "Raw Spun Yarn (100% Banana Fibre)",
-    "price": "Bulk Quote",
+    "price": "480",
     "unit": "kg",
-    "dimensions": "Coarse Spun Rolls",
+    "dimensions": "1 kg Spun Roll",
     "category": "Banana Fibre & Yarn",
     "vertical": "Banana Fibre & Yarn",
     "material": "100% Banana Fibre",
-    "moq": "25 kg",
-    "image": "images/products/yarn-raw-spun.jpg",
+    "image": "images/products/ecom-banana-yarn.jpg",
     "industries": [
       "interiors",
       "lifestyle"
@@ -1028,14 +1042,13 @@
   {
     "id": 132,
     "name": "Fine Yarn Blend (Silky Natural Finish)",
-    "price": "Bulk Quote",
+    "price": "650",
     "unit": "kg",
-    "dimensions": "Fine-Count Cones",
+    "dimensions": "1 kg Fine Cone",
     "category": "Banana Fibre & Yarn",
     "vertical": "Banana Fibre & Yarn",
     "material": "Banana & Cotton Blend",
-    "moq": "25 kg",
-    "image": "images/products/yarn-fine-blend.jpg",
+    "image": "images/products/ecom-banana-yarn.jpg",
     "industries": [
       "lifestyle",
       "interiors"
@@ -1045,14 +1058,13 @@
   {
     "id": 133,
     "name": "Dehydrated Onion Flakes & Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk Packs (5 kg / 25 kg)",
+    "price": "280",
+    "unit": "500g",
+    "dimensions": "500g Pouch",
     "category": "Dehydrated Veg & Fruit",
     "vertical": "Dehydrated Veg & Fruit",
     "material": "100% Natural Dehydrated",
-    "moq": "25 kg",
-    "image": "images/products/dehydrated-onion.jpg",
+    "image": "images/products/ecom-dehydrated-onion-garlic.jpg",
     "industries": [
       "food",
       "hotels"
@@ -1062,14 +1074,13 @@
   {
     "id": 134,
     "name": "Dehydrated Garlic Flakes & Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk Packs (5 kg / 25 kg)",
+    "price": "320",
+    "unit": "500g",
+    "dimensions": "500g Pouch",
     "category": "Dehydrated Veg & Fruit",
     "vertical": "Dehydrated Veg & Fruit",
     "material": "100% Natural Dehydrated",
-    "moq": "25 kg",
-    "image": "images/products/dehydrated-garlic.jpg",
+    "image": "images/products/ecom-dehydrated-onion-garlic.jpg",
     "industries": [
       "food",
       "hotels"
@@ -1079,14 +1090,13 @@
   {
     "id": 135,
     "name": "Dehydrated Ginger & Moringa Powders",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk Packs (5 kg / 25 kg)",
+    "price": "360",
+    "unit": "500g",
+    "dimensions": "500g Pouch",
     "category": "Dehydrated Veg & Fruit",
     "vertical": "Dehydrated Veg & Fruit",
     "material": "100% Natural Dehydrated",
-    "moq": "25 kg",
-    "image": "images/products/dehydrated-ginger-moringa.jpg",
+    "image": "images/products/ecom-dehydrated-greens-fruits.jpg",
     "industries": [
       "food",
       "wellness"
@@ -1096,14 +1106,13 @@
   {
     "id": 136,
     "name": "Dehydrated Fruit Powders (Mango, Banana, Pomegranate)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk Packs (5 kg / 25 kg)",
+    "price": "420",
+    "unit": "500g",
+    "dimensions": "500g Pouch",
     "category": "Dehydrated Veg & Fruit",
     "vertical": "Dehydrated Veg & Fruit",
     "material": "100% Natural Dehydrated",
-    "moq": "25 kg",
-    "image": "images/products/dehydrated-fruit-powders.jpg",
+    "image": "images/products/ecom-dehydrated-greens-fruits.jpg",
     "industries": [
       "food",
       "wellness"
@@ -1113,14 +1122,13 @@
   {
     "id": 137,
     "name": "Dehydrated Leafy Greens (Spinach & Curry Leaves)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk Packs (5 kg / 25 kg)",
+    "price": "340",
+    "unit": "500g",
+    "dimensions": "500g Pouch",
     "category": "Dehydrated Veg & Fruit",
     "vertical": "Dehydrated Veg & Fruit",
     "material": "100% Natural Dehydrated",
-    "moq": "25 kg",
-    "image": "images/products/dehydrated-leafy-greens.jpg",
+    "image": "images/products/ecom-dehydrated-greens-fruits.jpg",
     "industries": [
       "food",
       "wellness"
@@ -1130,14 +1138,13 @@
   {
     "id": 138,
     "name": "Mixed Dehydrated Vegetables (Beetroot & Carrot Flakes)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk Packs (5 kg / 25 kg)",
+    "price": "310",
+    "unit": "500g",
+    "dimensions": "500g Pouch",
     "category": "Dehydrated Veg & Fruit",
     "vertical": "Dehydrated Veg & Fruit",
     "material": "100% Natural Dehydrated",
-    "moq": "25 kg",
-    "image": "images/products/dehydrated-mixed-veg.jpg",
+    "image": "images/products/ecom-dehydrated-greens-fruits.jpg",
     "industries": [
       "food",
       "hotels"
@@ -1145,207 +1152,66 @@
     "originalText": "Beetroot, carrot & mixed veggie flakes—rich natural color, convenient, chemical-free."
   },
   {
-    "id": 139,
-    "name": "Turmeric Powder (Min 3% Curcumin)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-turmeric.jpg",
-    "industries": [
-      "food",
-      "wellness",
-      "hotels"
-    ],
-    "originalText": "Curcuma Longa root powder with minimum 3% curcumin. 100% natural, export quality."
-  },
-  {
-    "id": 140,
-    "name": "Premium Red Chilli Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-chilli.jpg",
-    "industries": [
-      "food",
-      "hotels"
-    ],
-    "originalText": "Premium quality dried red chillies, available in mild to hot heat grades."
-  },
-  {
-    "id": 141,
-    "name": "Authentic South Indian Sambar Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-sambar.jpg",
-    "industries": [
-      "food",
-      "hotels"
-    ],
-    "originalText": "Authentic South Indian masala blend of roasted spices and lentils."
-  },
-  {
-    "id": 142,
-    "name": "Curry Leaves Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-curry-leaves.jpg",
-    "industries": [
-      "food",
-      "wellness"
-    ],
-    "originalText": "Freshly shade-dried and finely ground aromatic curry leaves powder."
-  },
-  {
-    "id": 143,
-    "name": "Tellicherry Black Pepper Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-pepper.jpg",
-    "industries": [
-      "food",
-      "hotels"
-    ],
-    "originalText": "Fine-ground Tellicherry peppercorns with bold aroma and pungency."
-  },
-  {
-    "id": 144,
-    "name": "Roasted Cumin Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-cumin.jpg",
-    "industries": [
-      "food",
-      "hotels"
-    ],
-    "originalText": "Ground roasted cumin seeds, 100% natural and pure."
-  },
-  {
-    "id": 145,
-    "name": "Garam Masala (Whole Spice Blend)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-garam-masala.jpg",
-    "industries": [
-      "food",
-      "hotels"
-    ],
-    "originalText": "Aromatic blend of handpicked whole Indian spices for rich culinary flavor."
-  },
-  {
-    "id": 146,
-    "name": "Pure Moringa Leaf Powder",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Retail Packs",
-    "category": "Spice Powders",
-    "vertical": "Spice Powders",
-    "material": "100% Pure Indian Spice",
-    "moq": "25 kg",
-    "image": "images/products/spice-moringa.jpg",
-    "industries": [
-      "food",
-      "wellness"
-    ],
-    "originalText": "100% pure Moringa Oleifera leaf powder, rich in plant nutrients and antioxidants."
-  },
-  {
     "id": 147,
     "name": "Premium Almonds (Badam)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "490",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-almonds.jpg",
+    "image": "images/products/ecom-dryfruits-nuts.jpg",
     "industries": [
       "food",
       "corporate",
       "weddings"
     ],
-    "originalText": "Crunchy, nutrient-rich natural almonds for bulk supply and corporate/festive gifting."
+    "originalText": "Crunchy, nutrient-rich natural almonds for daily nutrition and gifting."
   },
   {
     "id": 148,
     "name": "Whole Cashew Nuts (Kaju)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "520",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-cashews.jpg",
+    "image": "images/products/ecom-dryfruits-nuts.jpg",
     "industries": [
       "food",
       "corporate",
       "weddings"
     ],
-    "originalText": "Creamy, whole premium-grade cashew nuts for hospitality, retail, and hampers."
+    "originalText": "Creamy, whole premium-grade cashew nuts."
   },
   {
     "id": 149,
     "name": "Roasted & Natural Pistachios (Pista)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "640",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-pistachios.jpg",
+    "image": "images/products/ecom-dryfruits-nuts.jpg",
     "industries": [
       "food",
       "corporate",
       "weddings"
     ],
-    "originalText": "Lightly salted or natural nutrient-dense pistachios in bulk."
+    "originalText": "Lightly salted or natural nutrient-dense pistachios."
   },
   {
     "id": 150,
     "name": "Golden Raisins (Kishmish)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "260",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-raisins.jpg",
+    "image": "images/products/ecom-dryfruits-berries.jpg",
     "industries": [
       "food",
       "corporate",
@@ -1356,14 +1222,13 @@
   {
     "id": 151,
     "name": "Premium Walnut Halves (Akhrot)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "580",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-walnuts.jpg",
+    "image": "images/products/ecom-dryfruits-berries.jpg",
     "industries": [
       "food",
       "wellness",
@@ -1374,14 +1239,13 @@
   {
     "id": 152,
     "name": "Premium Dates (Khajur)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "380",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-dates.jpg",
+    "image": "images/products/ecom-dryfruits-berries.jpg",
     "industries": [
       "food",
       "corporate",
@@ -1392,14 +1256,13 @@
   {
     "id": 153,
     "name": "Dried Figs (Anjeer)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "560",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-figs.jpg",
+    "image": "images/products/ecom-dryfruits-berries.jpg",
     "industries": [
       "food",
       "wellness",
@@ -1410,19 +1273,33 @@
   {
     "id": 154,
     "name": "Dried Apricots (Jardalu)",
-    "price": "Bulk Quote",
-    "unit": "kg",
-    "dimensions": "Bulk / Gift Packs",
+    "price": "440",
+    "unit": "500g",
+    "dimensions": "500g Pack",
     "category": "Dry Fruits & Nuts",
     "vertical": "Dry Fruits & Nuts",
     "material": "Handpicked Natural",
-    "moq": "10 kg",
-    "image": "images/products/dry-apricots.jpg",
+    "image": "images/products/ecom-dryfruits-berries.jpg",
     "industries": [
       "food",
       "wellness",
       "corporate"
     ],
     "originalText": "Sweet, tangy, vitamin-rich dried apricots."
+  },
+  {
+    "id": 322,
+    "page": 33,
+    "name": "Jute-Accented Executive Document Folder",
+    "price": "275",
+    "dimensions": "Width 21” / Height 14 “",
+    "category": "Jute Products",
+    "image": "images/page_33_img_1.jpeg",
+    "originalText": "Product Name : File Folder \nPrice : 275",
+    "industries": [
+      "corporate"
+    ],
+    "unit": "pc",
+    "vertical": "Handcrafted Banana Fibre"
   }
 ]
