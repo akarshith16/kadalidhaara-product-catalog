@@ -35,16 +35,9 @@ const categories = [
     image: '/images/products/ecom-dehydrated-onion-garlic.jpg',
     link: '/shop?category=Dehydrated%20Veg%20%26%20Fruit',
   },
-  {
-    title: 'Dry Fruits & Nuts',
-    count: '8 Varieties',
-    desc: 'Handpicked almonds, cashews, pistachios, raisins, walnuts, dates, figs & apricots.',
-    image: '/images/products/ecom-dryfruits-nuts.jpg',
-    link: '/shop?category=Dry%20Fruits%20%26%20Nuts',
-  },
 ];
 
-const featuredIds = [1, 2, 115, 120, 128, 133, 147, 148];
+const featuredIds = [1, 2, 115, 120, 128, 133, 135, 4];
 
 const Home = () => {
   useEffect(() => {
@@ -71,7 +64,7 @@ const Home = () => {
             </div>
             <h1>Earth-Crafted Essentials for Every Home &amp; Table</h1>
             <p className="strip-desc">
-              Shop handcrafted banana-fibre homeware, biodegradable rice-husk tableware, natural weaving yarns, dehydrated produce, and handpicked dry fruits — all 100% plastic-free and chemical-free.
+              Shop handcrafted banana-fibre homeware, biodegradable rice-husk tableware, natural weaving yarns, and pure dehydrated produce — all 100% plastic-free and chemical-free.
             </p>
             <div className="hero-cta-row">
               <Link to="/shop" className="btn-hero-primary">
@@ -95,14 +88,14 @@ const Home = () => {
           <div className="verticals-header">
             <div>
               <span className="section-eyebrow">Shop by Category</span>
-              <h2>Explore Our Five Natural Collections</h2>
+              <h2>Explore Our Four Natural Collections</h2>
             </div>
             <Link to="/shop" className="vertical-link-cta" style={{ fontSize: '0.95rem' }}>
-              View All 80 Products <ArrowRight size={16} />
+              View All 72 Products <ArrowRight size={16} />
             </Link>
           </div>
 
-          <div className="verticals-grid verticals-grid-5">
+          <div className="verticals-grid verticals-grid-4">
             {categories.map((cat, idx) => (
               <RevealSection key={cat.title} delay={idx * 70}>
                 <Link to={cat.link} className="vertical-card" style={{ height: '100%' }}>
@@ -136,7 +129,7 @@ const Home = () => {
                 <p>Handpicked best-sellers across crafts, tableware, yarns, and natural pantry essentials.</p>
               </div>
               <Link to="/shop" className="btn-download-linesheet">
-                Browse Full Store (80 Items) <ArrowRight size={15} />
+                Browse Full Store (72 Items) <ArrowRight size={15} />
               </Link>
             </div>
 

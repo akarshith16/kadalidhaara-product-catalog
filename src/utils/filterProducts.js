@@ -46,10 +46,8 @@ export function filterAndSortProducts(
       );
     } else if (selectedMaterial === 'Rice Husk & Natural Fiber') {
       result = result.filter((p) => p.category === 'Biodegradable Tableware');
-    } else if (selectedMaterial === 'Dehydrated & Dry Fruits') {
-      result = result.filter((p) =>
-        ['Dehydrated Veg & Fruit', 'Dry Fruits & Nuts'].includes(p.category)
-      );
+    } else if (selectedMaterial === 'Dehydrated Produce') {
+      result = result.filter((p) => p.category === 'Dehydrated Veg & Fruit');
     } else if (selectedMaterial === 'Banana Fiber') {
       result = result.filter(
         (p) =>

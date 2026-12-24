@@ -11,7 +11,7 @@ const Footer = () => {
           </div>
           <h3>Kadali Dhaara Naturals</h3>
           <p>
-            100% natural, biodegradable &amp; handcrafted products from Pulivendula, Andhra Pradesh — banana fibre decor, biodegradable tableware, natural yarns, dehydrated produce, and dry fruits.
+            100% natural, biodegradable &amp; handcrafted products from Pulivendula, Andhra Pradesh — banana fibre decor, biodegradable tableware, natural yarns, and dehydrated produce.
           </p>
           <p style={{ marginTop: '0.75rem' }}><strong>Email:</strong> kadalidhaara@gmail.com</p>
           <p><strong>WhatsApp / Call:</strong> +91 91102 51901</p>
@@ -20,12 +20,11 @@ const Footer = () => {
         <div className="footer-section">
           <h4>Shop Categories</h4>
           <ul>
-            <li><Link to="/shop">All Products (80)</Link></li>
+            <li><Link to="/shop">All Products (72)</Link></li>
             <li><Link to="/shop?category=Baskets%20%26%20Trays">Banana Fibre Crafts</Link></li>
             <li><Link to="/shop?category=Biodegradable%20Tableware">Biodegradable Tableware</Link></li>
             <li><Link to="/shop?category=Banana%20Fibre%20%26%20Yarn">Banana Fibre &amp; Yarns</Link></li>
             <li><Link to="/shop?category=Dehydrated%20Veg%20%26%20Fruit">Dehydrated Veg &amp; Fruit</Link></li>
-            <li><Link to="/shop?category=Dry%20Fruits%20%26%20Nuts">Premium Dry Fruits &amp; Nuts</Link></li>
           </ul>
         </div>
 

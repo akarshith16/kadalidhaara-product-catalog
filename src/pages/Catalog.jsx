@@ -52,7 +52,7 @@ const Catalog = () => {
     <div className="catalog-master-page">
       <HeroSection
         title="Shop Kadali Dhaara"
-        subtitle="Browse all 80 natural products — handcrafted banana-fibre decor, biodegradable tableware, yarns, dehydrated produce & dry fruits."
+        subtitle="Browse all 72 natural products — handcrafted banana-fibre decor, biodegradable tableware, yarns & dehydrated produce."
         imageClass="hero-home"
       />
 

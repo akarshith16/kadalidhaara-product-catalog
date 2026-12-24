@@ -6,7 +6,6 @@ const categories = [
   'Biodegradable Tableware',
   'Banana Fibre & Yarn',
   'Dehydrated Veg & Fruit',
-  'Dry Fruits & Nuts',
   'Baskets & Trays',
   'Mats & Covers',
   'Bags & Handbags',
@@ -21,7 +20,7 @@ const materials = [
   'Banana Bark',
   'Jute Blends',
   'Rice Husk & Natural Fiber',
-  'Dehydrated & Dry Fruits'
+  'Dehydrated Produce'
 ];
 
 const priceRanges = [
@@ -67,7 +66,7 @@ const CatalogFilters = ({
           <Search size={18} className="search-icon" />
           <input
             type="text"
-            placeholder="Search 80 products (e.g. Parcel Box, Almonds, Yarn, Onion Flakes, Basket...)"
+            placeholder="Search 72 products (e.g. Parcel Box, Yarn, Onion Flakes, Basket...)"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />

@@ -4344,3 +4344,41 @@ html {
     transition: none;
   }
 }
+
+/* ==========================================================================
+   THREE.JS WEBGL CANVAS & 4-VERTICAL GRID
+   ========================================================================== */
+.three-webgl-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.app-container {
+  position: relative;
+  z-index: 1;
+}
+
+.home-header-strip {
+  background: linear-gradient(135deg, rgba(250, 248, 242, 0.72) 0%, rgba(235, 241, 235, 0.55) 100%);
+  backdrop-filter: blur(4px);
+}
+
+.verticals-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1100px) {
+  .verticals-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .verticals-grid-4 {
+    grid-template-columns: 1fr;
+  }
+}

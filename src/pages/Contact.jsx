@@ -91,7 +91,7 @@ const Contact = () => {
 
             <div className="assistant-action-row">
               <Link to="/shop" className="btn-assistant-catalog">
-                Shop All 80 Products
+                Shop All 72 Products
               </Link>
             </div>
           </div>

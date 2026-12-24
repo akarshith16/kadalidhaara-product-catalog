@@ -91,7 +91,7 @@ const InquiryDrawer = () => {
             <div className="empty-basket">
               <ShoppingBag size={48} className="empty-icon" />
               <h4>Your cart is empty</h4>
-              <p>Browse our natural crafts, tableware, yarns, dehydrated produce, and dry fruits to add items.</p>
+              <p>Browse our natural crafts, tableware, yarns, and dehydrated produce to add items.</p>
               <button className="btn-browse-drawer" onClick={() => setIsDrawerOpen(false)}>
                 Continue Shopping
               </button>

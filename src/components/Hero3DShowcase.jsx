@@ -3,7 +3,7 @@ import { Eye, Plus, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
 import { useInquiry } from '../context/InquiryContext';
 import allProductsData from '../products_mapped.json';
 
-const showcaseIds = [1, 114, 128, 133, 147];
+const showcaseIds = [1, 114, 128, 133, 2];
 
 const Hero3DShowcase = () => {
   const { setQuickViewProduct, addToBasket } = useInquiry();

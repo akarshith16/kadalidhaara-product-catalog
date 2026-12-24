@@ -87,7 +87,7 @@ const BulkOrders = () => {
             <div className="process-card">
               <div className="process-num">1</div>
               <h4>Assortment Selection & RFQ</h4>
-              <p>Browse our 80 products across crafts, tableware, yarns, dehydrated produce, and dry fruits, or send custom specs via WhatsApp or Email.</p>
+              <p>Browse our 72 products across crafts, tableware, yarns, and dehydrated produce, or send custom specs via WhatsApp or Email.</p>
             </div>
 
             <div className="process-card">
@@ -166,7 +166,7 @@ const BulkOrders = () => {
             </a>
 
             <Link to="/shop" className="btn-bulk-catalog">
-              <FileText size={20} /> Browse Full Store (80 Items)
+              <FileText size={20} /> Browse Full Store (72 Items)
             </Link>
           </div>
         </div>
