@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles, ShieldCheck, Truck, Leaf, Package, PhoneCall } from 'lucide-react';
 import allProductsData from '../products_mapped.json';
 import ProductCard from '../components/ProductCard';
+import Hero3DShowcase from '../components/Hero3DShowcase';
 
 const categories = [
   {
@@ -82,7 +83,7 @@ const Home = () => {
           </div>
 
           <div className="home-strip-logo-card">
-            <img src="/images/logo.jpg" alt="Kadali Dhaara Naturals" className="hero-brand-logo" />
+            <Hero3DShowcase />
           </div>
         </div>
       </section>

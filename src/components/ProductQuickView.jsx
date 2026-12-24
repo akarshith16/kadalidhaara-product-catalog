@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { useInquiry } from '../context/InquiryContext';
 import { X, Check, ShoppingBag, MessageCircle, ShieldCheck, Truck, Layers, Ruler } from 'lucide-react';
@@ -8,6 +8,7 @@ const ProductQuickView = () => {
   const [qty, setQty] = useState(1);
   const [note, setNote] = useState('');
   const [addedAnimation, setAddedAnimation] = useState(false);
+  const stageRef = useRef(null);
 
   if (!quickViewProduct) return null;
 
@@ -48,8 +49,24 @@ const ProductQuickView = () => {
 
         <div className="quick-view-content">
           <div className="quick-view-gallery">
-            <div className="main-image-wrapper">
-              <img src={`/${product.image}`} alt={product.name} className="quick-view-img" />
+            <div
+              className="main-image-wrapper quickview-3d-stage"
+              ref={stageRef}
+              onMouseMove={(e) => {
+                if (!stageRef.current) return;
+                const rect = stageRef.current.getBoundingClientRect();
+                const rx = -((e.clientY - rect.top - rect.height / 2) / (rect.height / 2)) * 10;
+                const ry = ((e.clientX - rect.left - rect.width / 2) / (rect.width / 2)) * 10;
+                stageRef.current.style.setProperty('--qrx', `${rx.toFixed(2)}deg`);
+                stageRef.current.style.setProperty('--qry', `${ry.toFixed(2)}deg`);
+              }}
+              onMouseLeave={() => {
+                if (!stageRef.current) return;
+                stageRef.current.style.setProperty('--qrx', '0deg');
+                stageRef.current.style.setProperty('--qry', '0deg');
+              }}
+            >
+              <img src={`/${product.image}`} alt={product.name} className="quick-view-img quickview-3d-img" />
               <div className="badge-overlay">
                 <span className="eco-pill">100% Natural &amp; Biodegradable</span>
               </div>
