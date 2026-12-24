@@ -169,7 +169,7 @@
     "price": "685",
     "dimensions": "Height 18 “ / Width 14”",
     "category": "Bags & Handbags",
-    "image": "images/page_20_img_1.jpeg",
+    "image": "images/products/kd-019-shoulder-bag.jpg",
     "originalText": "19. Banana Fiber Xolo Bag \nDimension : Height 18 “ / Width 14” \n \n \nPrice :685",
     "industries": [
       "lifestyle"
@@ -201,7 +201,7 @@
     "price": "1950",
     "dimensions": "Height 6 Feet / Width 3 Feet Retail",
     "category": "Mats & Covers",
-    "image": "images/page_23_img_1.jpeg",
+    "image": "images/products/kd-022-seat-cover.jpg",
     "originalText": "22. Banana Fibre Car Sheet Cover \nDimension : Height 6 Feet / Width 3 Feet Retail  \n \nPrice :1950 (1 set)",
     "industries": [
       "hotels"
@@ -216,7 +216,7 @@
     "price": "310",
     "dimensions": "Dia 29 “ / Width 10”",
     "category": "Baskets & Trays",
-    "image": "images/page_24_img_1.jpeg",
+    "image": "images/products/kd-023-lotus-platter.jpg",
     "originalText": "23. Banana Fibre Handmade Tray \nDimension : Dia 29 “ / Width 10” \n \nPrice :310",
     "industries": [
       "hotels",
@@ -536,7 +536,7 @@
     "price": "150",
     "dimensions": "",
     "category": "Decor & Utility",
-    "image": "images/page_78_img_1.jpeg",
+    "image": "images/products/kd-077-pooja-broom.jpg",
     "originalText": "78. Banana Fiber Puja Broom \nProduct Name : \nBanana Fiber Pooja Groom  \n \nPrice : 150",
     "industries": [
       "lifestyle",
@@ -731,7 +731,7 @@
     "price": "450",
     "dimensions": "",
     "category": "Decor & Utility",
-    "image": "images/page_108_img_1.jpeg",
+    "image": "images/products/kd-107-cutlery-holder.jpg",
     "originalText": "108. Banana Fiber Handmade Spoon Holder \nProduct Name : \nBanana Fibre Handmade Spoon \nHolder \n \nPrice :450",
     "industries": [
       "lifestyle",
@@ -1294,7 +1294,7 @@
     "price": "275",
     "dimensions": "Width 21” / Height 14 “",
     "category": "Jute Products",
-    "image": "images/page_33_img_1.jpeg",
+    "image": "images/products/kd-322-document-folder.jpg",
     "originalText": "Product Name : File Folder \nPrice : 275",
     "industries": [
       "corporate"
