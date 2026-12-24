@@ -12,7 +12,6 @@ import InquiryDrawer from './components/InquiryDrawer';
 import ProductQuickView from './components/ProductQuickView';
 import LineSheetModal from './components/LineSheetModal';
 import { ScrollProgressBar } from './components/ScrollEffects';
-import ThreeScene from './components/ThreeScene';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -28,7 +27,6 @@ function App() {
       <Router>
         <ScrollToTop />
         <ScrollProgressBar />
-        <ThreeScene />
         <div className="app-container">
           <Navbar />
           <main className="main-content">
