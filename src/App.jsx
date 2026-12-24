@@ -11,6 +11,7 @@ import { InquiryProvider } from './context/InquiryContext';
 import InquiryDrawer from './components/InquiryDrawer';
 import ProductQuickView from './components/ProductQuickView';
 import LineSheetModal from './components/LineSheetModal';
+import { ScrollProgressBar } from './components/ScrollEffects';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -25,6 +26,7 @@ function App() {
     <InquiryProvider>
       <Router>
         <ScrollToTop />
+        <ScrollProgressBar />
         <div className="app-container">
           <Navbar />
           <main className="main-content">

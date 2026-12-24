@@ -4,6 +4,7 @@ import { ArrowRight, Sparkles, ShieldCheck, Truck, Leaf, Package, PhoneCall } fr
 import allProductsData from '../products_mapped.json';
 import ProductCard from '../components/ProductCard';
 import Hero3DShowcase from '../components/Hero3DShowcase';
+import { RevealSection } from '../components/ScrollEffects';
 
 const categories = [
   {
@@ -89,87 +90,98 @@ const Home = () => {
       </section>
 
       {/* Shop by Category (5 Clean Verticals) */}
-      <section className="verticals-showcase-section">
-        <div className="verticals-header">
-          <div>
-            <span className="section-eyebrow">Shop by Category</span>
-            <h2>Explore Our Five Natural Collections</h2>
-          </div>
-          <Link to="/shop" className="vertical-link-cta" style={{ fontSize: '0.95rem' }}>
-            View All 80 Products <ArrowRight size={16} />
-          </Link>
-        </div>
-
-        <div className="verticals-grid verticals-grid-5">
-          {categories.map((cat) => (
-            <Link to={cat.link} key={cat.title} className="vertical-card">
-              <div className="vertical-img-wrap">
-                <img src={cat.image} alt={cat.title} loading="lazy" />
-              </div>
-              <div className="vertical-body">
-                <div className="vertical-top-row">
-                  <h3>{cat.title}</h3>
-                  <span className="vertical-count">{cat.count}</span>
-                </div>
-                <p>{cat.desc}</p>
-                <span className="vertical-link-cta">
-                  Shop Collection <ArrowRight size={14} />
-                </span>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* Featured Best-Sellers */}
-      <section className="home-catalog-section">
-        <div className="catalog-content-container">
-          <div className="home-catalog-bar">
-            <div className="home-catalog-heading">
-              <h2>Customer Favorites</h2>
-              <p>Handpicked best-sellers across crafts, tableware, yarns, and natural pantry essentials.</p>
+      <RevealSection>
+        <section className="verticals-showcase-section">
+          <div className="verticals-header">
+            <div>
+              <span className="section-eyebrow">Shop by Category</span>
+              <h2>Explore Our Five Natural Collections</h2>
             </div>
-            <Link to="/shop" className="btn-download-linesheet">
-              Browse Full Store (80 Items) <ArrowRight size={15} />
+            <Link to="/shop" className="vertical-link-cta" style={{ fontSize: '0.95rem' }}>
+              View All 80 Products <ArrowRight size={16} />
             </Link>
           </div>
 
-          <div className="products-grid">
-            {featuredProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
+          <div className="verticals-grid verticals-grid-5">
+            {categories.map((cat, idx) => (
+              <RevealSection key={cat.title} delay={idx * 70}>
+                <Link to={cat.link} className="vertical-card" style={{ height: '100%' }}>
+                  <div className="vertical-img-wrap">
+                    <img src={cat.image} alt={cat.title} loading="lazy" />
+                  </div>
+                  <div className="vertical-body">
+                    <div className="vertical-top-row">
+                      <h3>{cat.title}</h3>
+                      <span className="vertical-count">{cat.count}</span>
+                    </div>
+                    <p>{cat.desc}</p>
+                    <span className="vertical-link-cta">
+                      Shop Collection <ArrowRight size={14} />
+                    </span>
+                  </div>
+                </Link>
+              </RevealSection>
             ))}
           </div>
-        </div>
-      </section>
+        </section>
+      </RevealSection>
+
+      {/* Featured Best-Sellers */}
+      <RevealSection>
+        <section className="home-catalog-section">
+          <div className="catalog-content-container">
+            <div className="home-catalog-bar">
+              <div className="home-catalog-heading">
+                <h2>Customer Favorites</h2>
+                <p>Handpicked best-sellers across crafts, tableware, yarns, and natural pantry essentials.</p>
+              </div>
+              <Link to="/shop" className="btn-download-linesheet">
+                Browse Full Store (80 Items) <ArrowRight size={15} />
+              </Link>
+            </div>
+
+            <div className="products-grid">
+              {featuredProducts.map((product, idx) => (
+                <RevealSection key={product.id} delay={(idx % 4) * 65}>
+                  <ProductCard product={product} />
+                </RevealSection>
+              ))}
+            </div>
+          </div>
+        </section>
+      </RevealSection>
 
       {/* Dedicated Bulk Orders Section */}
-      <section className="bulk-callout-section">
-        <div className="bulk-callout-card">
-          <div className="bulk-callout-text">
-            <span className="bulk-eyebrow"><Package size={14} /> For Businesses, Events &amp; Catering</span>
-            <h2>Ordering in Bulk or Need Custom Branding?</h2>
-            <p>
-              We supply hotels, restaurants, cloud kitchens, weddings, and corporate gifting teams with tiered wholesale pricing, custom-sized packaging, and pan-India dispatch.
-            </p>
+      <RevealSection>
+        <section className="bulk-callout-section">
+          <div className="bulk-callout-card">
+            <div className="bulk-callout-text">
+              <span className="bulk-eyebrow"><Package size={14} /> For Businesses, Events &amp; Catering</span>
+              <h2>Ordering in Bulk or Need Custom Branding?</h2>
+              <p>
+                We supply hotels, restaurants, cloud kitchens, weddings, and corporate gifting teams with tiered wholesale pricing, custom-sized packaging, and pan-India dispatch.
+              </p>
+            </div>
+            <div className="bulk-callout-actions">
+              <Link to="/bulk-orders" className="btn-hero-primary">
+                Explore Bulk Orders <ArrowRight size={16} />
+              </Link>
+              <a
+                href="https://wa.me/919110251901?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20would%20like%20to%20inquire%20about%20a%20bulk%20order."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-bulk-wa-outline"
+              >
+                <PhoneCall size={15} /> WhatsApp: +91 91102 51901
+              </a>
+            </div>
           </div>
-          <div className="bulk-callout-actions">
-            <Link to="/bulk-orders" className="btn-hero-primary">
-              Explore Bulk Orders <ArrowRight size={16} />
-            </Link>
-            <a
-              href="https://wa.me/919110251901?text=Hi%20Kadali%20Dhaara%20Team%2C%20I%20would%20like%20to%20inquire%20about%20a%20bulk%20order."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-bulk-wa-outline"
-            >
-              <PhoneCall size={15} /> WhatsApp: +91 91102 51901
-            </a>
-          </div>
-        </div>
-      </section>
+        </section>
+      </RevealSection>
 
       {/* Trust Pillars */}
-      <section className="value-props-strip">
+      <RevealSection>
+        <section className="value-props-strip">
         <div className="prop-item">
           <Leaf size={20} className="prop-icon" />
           <div>
@@ -192,6 +204,7 @@ const Home = () => {
           </div>
         </div>
       </section>
+      </RevealSection>
     </div>
   );
 };

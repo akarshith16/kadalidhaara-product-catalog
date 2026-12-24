@@ -1,24 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --primary-color: #B85A34; /* Terracotta Clay from KD Logo */
-  --primary-dark: #964525;
-  --secondary-color: #F7F5F0; /* Alabaster Ivory from KD Logo */
-  --accent-color: #4E6E4E; /* Sage Leaf Green from KD Logo */
-  --accent-gold: #C68B59;
-  --dark-color: #2A3B2C; /* Deep Forest Charcoal from KadaliDhaara Wordmark */
-  --light-gray: #E6E0D4;
-  --border-subtle: rgba(42, 59, 44, 0.12);
-  --text-main: #2A3B2C;
-  --text-light: #5C6B5E;
-  --card-bg: #FDFCF9;
+  --primary-color: #2E5A36; /* Banana-Leaf Emerald */
+  --primary-dark: #1F3F25;
+  --secondary-color: #FAF8F2; /* Warm Sunlit Oat */
+  --accent-color: #C4923B; /* Golden Banana Fibre / Raw Honey */
+  --accent-gold: #C4923B;
+  --dark-color: #1C2B1E; /* Deep Botanical Moss */
+  --light-gray: #E6E3D8;
+  --border-subtle: rgba(46, 90, 54, 0.12);
+  --text-main: #1C2B1E;
+  --text-light: #556657;
+  --card-bg: #FFFFFF;
+  --sage-tint: #EBF1EB;
   
   --font-heading: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   
-  --shadow-sm: 0 2px 8px rgba(42, 59, 44, 0.04);
-  --shadow-md: 0 8px 24px rgba(42, 59, 44, 0.08);
-  --shadow-lg: 0 16px 40px rgba(42, 59, 44, 0.12);
+  --shadow-sm: 0 2px 8px rgba(28, 43, 30, 0.04);
+  --shadow-md: 0 8px 24px rgba(28, 43, 30, 0.08);
+  --shadow-lg: 0 16px 40px rgba(28, 43, 30, 0.12);
   --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -4261,5 +4262,85 @@ a {
   }
   .hero-3d-card.pos-right {
     transform: translateX(85px) translateZ(-35px) rotateY(-20deg) scale(0.8);
+  }
+}
+
+/* ==========================================================================
+   SCROLL PROGRESS BAR, STAGGERED REVEAL TRANSITIONS & BOTANICAL THEME POLISH
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+}
+
+.scroll-progress-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 2000;
+  background: transparent;
+  pointer-events: none;
+}
+
+.scroll-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-color) 0%, var(--accent-color) 100%);
+  transition: width 0.08s linear;
+  border-radius: 0 2px 2px 0;
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(26px) scale(0.985);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Banana-Leaf Emerald & Golden Fibre Theme Accents */
+.btn-hero-primary {
+  background: var(--primary-color);
+  box-shadow: 0 6px 18px rgba(46, 90, 54, 0.25);
+}
+
+.btn-hero-primary:hover {
+  background: var(--primary-dark);
+}
+
+.hero-3d-glow {
+  background: radial-gradient(
+    circle at var(--gx, 50%) var(--gy, 50%),
+    rgba(46, 90, 54, 0.2),
+    rgba(196, 146, 59, 0.16) 55%,
+    transparent 75%
+  );
+}
+
+.bulk-eyebrow {
+  color: #E3BA6B;
+}
+
+.vertical-count {
+  color: var(--primary-color);
+  background: var(--sage-tint);
+}
+
+.strip-badge {
+  background: var(--sage-tint);
+  color: var(--primary-color);
+  border-color: rgba(46, 90, 54, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }
