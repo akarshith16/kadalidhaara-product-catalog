@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import HeroSection from '../components/HeroSection';
 import { Phone, Mail, MapPin, Clock, MessageSquare, ShieldCheck, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import SEOHead from '../components/SEOHead';
 
 const Contact = () => {
   useEffect(() => {
@@ -10,6 +11,11 @@ const Contact = () => {
 
   return (
     <div className="contact-page">
+      <SEOHead
+        title="Contact Kadali Dhaara Naturals | WhatsApp +91 91102 51901 | Pulivendula, AP"
+        description="Contact Kadali Dhaara Naturals via WhatsApp (+91 91102 51901) or email (kadalidhaara@gmail.com) for product orders, bulk wholesale pricing, and custom eco-packaging inquiries."
+        path="/contact"
+      />
       <HeroSection 
         title="Connect with Our Artisan Desk" 
         subtitle="Direct access for bulk procurement, custom handicraft development, and export inquiries." 

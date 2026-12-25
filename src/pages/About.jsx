@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import HeroSection from '../components/HeroSection';
 import { Link } from 'react-router-dom';
+import SEOHead from '../components/SEOHead';
 import { Sparkles, Heart, Leaf, Users, ShieldCheck, Award, ArrowRight, CheckCircle2 } from 'lucide-react';
 
 const About = () => {
@@ -10,6 +11,11 @@ const About = () => {
 
   return (
     <div className="about-page">
+      <SEOHead
+        title="Our Story | Women Artisans of Pulivendula & Sustainable Crafts | Kadali Dhaara Naturals"
+        description="Learn how Kadali Dhaara Naturals empowers rural women artisans in Pulivendula, Andhra Pradesh to craft zero-waste banana fibre homeware, biodegradable tableware, and natural dehydrated produce."
+        path="/about"
+      />
       <HeroSection 
         title="Artisan Heritage & Sustainable Craft" 
         subtitle="Transforming post-harvest agricultural banana waste into export-grade luxury utility." 

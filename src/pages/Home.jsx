@@ -5,6 +5,7 @@ import allProductsData from '../products_mapped.json';
 import ProductCard from '../components/ProductCard';
 import Hero3DShowcase from '../components/Hero3DShowcase';
 import { RevealSection } from '../components/ScrollEffects';
+import SEOHead from '../components/SEOHead';
 
 const categories = [
   {
@@ -52,6 +53,11 @@ const Home = () => {
 
   return (
     <div className="home-page">
+      <SEOHead
+        title="Kadali Dhaara Naturals | Banana Fibre Crafts, Biodegradable Tableware, Yarns & Dehydrated Foods"
+        description="Shop Kadali Dhaara Naturals for handcrafted banana fibre baskets, trays, mats & bags, biodegradable rice-husk plates, parcel boxes & biriyani boxes, raw banana fibre yarns, and 100% natural dehydrated vegetables & fruit powders."
+        path="/"
+      />
       {/* Clean E-Commerce Hero */}
       <section className="home-header-strip">
         <div className="home-strip-grid">

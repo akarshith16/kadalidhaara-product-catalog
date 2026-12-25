@@ -16,6 +16,38 @@ import {
   Layers 
 } from 'lucide-react';
 import { useInquiry } from '../context/InquiryContext';
+import SEOHead from '../components/SEOHead';
+
+const bulkFaqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What is the minimum order quantity (MOQ) for bulk orders at Kadali Dhaara Naturals?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Trial wholesale MOQs start from 25 units per SKU for handcrafted banana fibre products, and tiered discounts up to 20% apply for 200+ units.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you supply biodegradable parcel boxes and plates in bulk for restaurants and events?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes, we supply rice-husk and natural-fiber biodegradable round and rectangle parcel boxes, biriyani boxes, square plates (5, 7, and 10 inch), bowls, tea cups, and spoons in bulk across India.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can we order custom branding or custom sizes?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes, we offer custom sizing, logo stamping, embossed lids, and moisture-sealed export packaging with 3–5 day sample turnaround.',
+      },
+    },
+  ],
+};
 
 const BulkOrders = () => {
   const { setIsDrawerOpen, setLineSheetData } = useInquiry();
@@ -31,6 +63,12 @@ const BulkOrders = () => {
 
   return (
     <div className="bulk-orders-page">
+      <SEOHead
+        title="Bulk & Wholesale Orders | Biodegradable Tableware, Banana Fibre Crafts & Dehydrated Produce | Kadali Dhaara"
+        description="Direct factory & artisan wholesale pricing for biodegradable parcel boxes, plates, banana fibre baskets, yarns, and dehydrated produce. Low MOQs starting at 25 units, custom branding, and pan-India dispatch."
+        path="/bulk-orders"
+        jsonLd={bulkFaqSchema}
+      />
       <HeroSection 
         title="Wholesale Sourcing & Custom B2B Manufacturing" 
         subtitle="End-to-end sustainable supply for luxury resorts, corporate gifting, event agencies, and retail brands." 
