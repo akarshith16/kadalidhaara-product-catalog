@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kadalidhaara.com/sitemap.xml
+Sitemap: https://www.kadalidhaara.com/sitemap.xml

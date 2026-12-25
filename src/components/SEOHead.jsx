@@ -6,7 +6,7 @@ import { useEffect } from 'react';
  */
 const SEOHead = ({ title, description, path = '/', jsonLd = null }) => {
   useEffect(() => {
-    const baseUrl = 'https://kadalidhaara.com';
+    const baseUrl = 'https://www.kadalidhaara.com';
     const fullUrl = `${baseUrl}${path}`;
 
     if (title) {

@@ -63,7 +63,7 @@ const Catalog = () => {
           name: p.name,
           sku: `KD-${String(p.id).padStart(3, '0')}`,
           category: p.category,
-          image: `https://kadalidhaara.com/${p.image}`,
+          image: `https://www.kadalidhaara.com/${p.image}`,
           description: p.originalText || `${p.name} by Kadali Dhaara Naturals`,
           brand: { '@type': 'Brand', name: 'Kadali Dhaara Naturals' },
           offers: {
@@ -71,7 +71,7 @@ const Catalog = () => {
             priceCurrency: 'INR',
             price: String(p.price),
             availability: 'https://schema.org/InStock',
-            url: `https://kadalidhaara.com/shop?category=${encodeURIComponent(p.category)}`,
+            url: `https://www.kadalidhaara.com/shop?category=${encodeURIComponent(p.category)}`,
           },
         },
       })),
